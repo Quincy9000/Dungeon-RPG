@@ -1,0 +1,51 @@
+[gd_scene load_steps=5 format=3 uid="uid://bd5q0aene0bec"]
+
+[ext_resource type="ArrayMesh" uid="uid://dkf2kys7ny1yl" path="res://Models/Dungeon/Meshes/dungeon_wall_crossing.res" id="1_rpiic"]
+[ext_resource type="ArrayMesh" uid="uid://r6shvu72t040" path="res://Models/Dungeon/Meshes/dungeon_floor_tile_small.res" id="2_rxx7d"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2yvqr"]
+size = Vector3(4, 4, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fkep8"]
+size = Vector3(4, 0.15, 4)
+
+[node name="Corner" type="Node3D"]
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_rpiic")
+skeleton = NodePath("../..")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D2"]
+collision_layer = 16
+collision_mask = 16
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="MeshInstance3D2/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+shape = SubResource("BoxShape3D_2yvqr")
+debug_fill = false
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="MeshInstance3D2/StaticBody3D"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.3711395e-08, 2, 0)
+shape = SubResource("BoxShape3D_2yvqr")
+debug_fill = false
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="MeshInstance3D2/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.025, 0)
+shape = SubResource("BoxShape3D_fkep8")
+debug_fill = false
+
+[node name="DungeonFloorTileSmall" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
+mesh = ExtResource("2_rxx7d")
+
+[node name="DungeonFloorTileSmall2" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
+mesh = ExtResource("2_rxx7d")
+
+[node name="DungeonFloorTileSmall3" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
+mesh = ExtResource("2_rxx7d")
+
+[node name="DungeonFloorTileSmall4" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -1)
+mesh = ExtResource("2_rxx7d")

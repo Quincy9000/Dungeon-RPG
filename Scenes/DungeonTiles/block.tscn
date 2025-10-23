@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://3ael56dt0wnb"]
+
+[ext_resource type="ArrayMesh" uid="uid://bx1jt3b1qiowg" path="res://Models/Dungeon/Meshes/dungeon_ceiling_tile.res" id="1_p6nwe"]
+
+[node name="Ceiling" type="Node3D"]
+
+[node name="DungeonCeilingTile" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
+mesh = ExtResource("1_p6nwe")
+skeleton = NodePath("")

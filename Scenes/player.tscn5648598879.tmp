@@ -1,0 +1,28 @@
+[gd_scene load_steps=4 format=3 uid="uid://gtif6e0l5mvd"]
+
+[ext_resource type="Script" uid="uid://jilicglfvdqo" path="res://Code/player.gd" id="1_cvnsp"]
+[ext_resource type="PackedScene" uid="uid://dfn2ywyajf2i2" path="res://Scenes/barbarian.tscn" id="1_v0iea"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_v0iea"]
+
+[node name="Player" type="CharacterBody3D"]
+script = ExtResource("1_cvnsp")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_v0iea")
+debug_color = Color(0, 0.6, 0.69803923, 1)
+
+[node name="Character" type="Node3D" parent="."]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="Barbarian" parent="Character" instance=ExtResource("1_v0iea")]
+
+[node name="PlayerCamera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.7253744, 0.68835455, 0, -0.68835455, 0.7253744, 0, 7.578169, 7.652994)
+top_level = true
+
+[node name="Center" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)

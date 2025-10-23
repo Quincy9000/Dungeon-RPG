@@ -1,0 +1,70 @@
+[gd_scene load_steps=10 format=3 uid="uid://c3tabj83cdmky"]
+
+[ext_resource type="Script" uid="uid://ci1oukr4nwar8" path="res://Code/character.gd" id="1_ghaa6"]
+[ext_resource type="PackedScene" uid="uid://bp6fi71jlufmp" path="res://Scenes/Actors/skeleton_minion.tscn" id="1_hghv2"]
+[ext_resource type="PackedScene" uid="uid://3qlrc38o0ojq" path="res://Scenes/Actors/skeleton_mage.tscn" id="3_0830c"]
+[ext_resource type="Script" uid="uid://i6r8n8bpulf5" path="res://Code/simple_enemy_ai.gd" id="4_287tu"]
+[ext_resource type="PackedScene" uid="uid://bnqvvn6vceiyc" path="res://Scenes/Actors/skeleton_golem.tscn" id="4_0830c"]
+[ext_resource type="Script" uid="uid://dymtdqpefuiti" path="res://Code/gold_on_death.gd" id="6_ghaa6"]
+[ext_resource type="PackedScene" uid="uid://bmrd1mk40csjq" path="res://Scenes/Tools/find_ground.tscn" id="7_1dp5w"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ne65n"]
+height = 2.1
+
+[sub_resource type="GDScript" id="GDScript_287tu"]
+script/source = "extends Node
+
+@export var enemy_variants: Array[PackedScene]
+
+@onready var enemy:Character = $\"..\"
+
+func _ready():
+	call_deferred(\"start\")
+	
+func start():
+	var model = enemy_variants.pick_random().instantiate()
+	enemy.add_child(model)
+	model.rotation.y = PI
+	model.position = Vector3(0, 0, 0)
+	enemy.model = model
+"
+
+[node name="Enemy" type="CharacterBody3D" node_paths=PackedStringArray("agent") groups=["combat", "enemy"]]
+collision_layer = 21
+collision_mask = 17
+script = ExtResource("1_ghaa6")
+agent = NodePath("Agent")
+
+[node name="SimpleEnemyAI" type="Node" parent="."]
+script = ExtResource("4_287tu")
+
+[node name="Agent" type="NavigationAgent3D" parent="."]
+path_desired_distance = 1.5
+navigation_layers = 3
+simplify_path = true
+height = 2.0
+neighbor_distance = 5.0
+debug_enabled = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0)
+shape = SubResource("CapsuleShape3D_ne65n")
+
+[node name="Timer" type="Timer" parent="."]
+
+[node name="GoldOnDeath" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3251065, 0.5109824, 0)
+script = ExtResource("6_ghaa6")
+
+[node name="FindGround" parent="." node_paths=PackedStringArray("target_move_to_ground") instance=ExtResource("7_1dp5w")]
+target_move_to_ground = NodePath("..")
+
+[node name="EnemyType" type="Node" parent="."]
+script = SubResource("GDScript_287tu")
+enemy_variants = Array[PackedScene]([ExtResource("1_hghv2"), ExtResource("3_0830c"), ExtResource("4_0830c")])
+
+[connection signal="child_entered_tree" from="." to="." method="on_child_added"]
+[connection signal="on_death" from="SimpleEnemyAI" to="GoldOnDeath" method="spawn_coins"]
+[connection signal="link_reached" from="Agent" to="SimpleEnemyAI" method="_on_agent_link_reached"]
+[connection signal="velocity_computed" from="Agent" to="." method="_on_navigation_agent_3d_velocity_computed"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

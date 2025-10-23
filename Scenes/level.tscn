@@ -1,0 +1,72 @@
+[gd_scene load_steps=25 format=3 uid="uid://vii6ty4kru6i"]
+
+[ext_resource type="PackedScene" uid="uid://hyu8cgfc8ak1" path="res://Scenes/Tools/dungeon_gen.tscn" id="1_k5f4k"]
+[ext_resource type="Script" uid="uid://c5m5kx32r8usi" path="res://Code/item_spawner.gd" id="3_6phgx"]
+[ext_resource type="ArrayMesh" uid="uid://80yag1kvdiur" path="res://Models/Dungeon/Meshes/dungeon_barrel_large.res" id="4_3a44l"]
+[ext_resource type="ArrayMesh" uid="uid://0fgtasigi006" path="res://Models/Dungeon/Meshes/dungeon_barrel_large_decorated.res" id="5_0cmrb"]
+[ext_resource type="ArrayMesh" uid="uid://dap4ve1p1g1px" path="res://Models/Dungeon/Meshes/dungeon_barrel_small.res" id="6_pnhnk"]
+[ext_resource type="ArrayMesh" uid="uid://cvig0lwfpdas2" path="res://Models/Dungeon/Meshes/dungeon_barrel_small_stack.res" id="7_24uko"]
+[ext_resource type="ArrayMesh" uid="uid://oghrsu7wireo" path="res://Models/Dungeon/Meshes/dungeon_box_large.res" id="8_gf56v"]
+[ext_resource type="ArrayMesh" uid="uid://dw13lx8ab6trd" path="res://Models/Dungeon/Meshes/dungeon_box_small.res" id="9_6y3s5"]
+[ext_resource type="Script" uid="uid://dv5k0ymak6xwm" path="res://Code/bake_nav.gd" id="10_00k4y"]
+[ext_resource type="ArrayMesh" uid="uid://wdwm4ktsh2gm" path="res://Models/Dungeon/Meshes/dungeon_box_small_decorated.res" id="10_u0did"]
+[ext_resource type="ArrayMesh" uid="uid://chvsfrfoay0ru" path="res://Models/Dungeon/Meshes/dungeon_box_stacked.res" id="11_53r2q"]
+[ext_resource type="ArrayMesh" uid="uid://cp06b5tqalw27" path="res://Models/Dungeon/Meshes/dungeon_bucket.res" id="12_luodc"]
+[ext_resource type="ArrayMesh" uid="uid://d2xs471ys5ipu" path="res://Models/Dungeon/Meshes/dungeon_bucket_pickaxes.res" id="13_1cgv8"]
+[ext_resource type="ArrayMesh" uid="uid://bek3ayh5xxi8g" path="res://Models/Dungeon/Meshes/dungeon_rocks.res" id="14_hcs0j"]
+[ext_resource type="ArrayMesh" uid="uid://226k7upvk53s" path="res://Models/Dungeon/Meshes/dungeon_rocks_small.res" id="15_t205d"]
+[ext_resource type="ArrayMesh" uid="uid://bwqycgxv77cb0" path="res://Models/Dungeon/Meshes/dungeon_rubble_half.res" id="16_idpk0"]
+[ext_resource type="ArrayMesh" uid="uid://4btebygac7el" path="res://Models/Dungeon/Meshes/dungeon_rubble_large.res" id="17_dw52x"]
+[ext_resource type="ArrayMesh" uid="uid://darqydema2sy2" path="res://Models/Dungeon/Meshes/dungeon_stool.res" id="18_ais7f"]
+[ext_resource type="ArrayMesh" uid="uid://dsniq0xpv5axc" path="res://Models/Dungeon/Meshes/dungeon_stool_round.res" id="19_re0q2"]
+[ext_resource type="ArrayMesh" uid="uid://dsp32nxfj66xq" path="res://Models/Dungeon/Meshes/dungeon_table_medium_tablecloth_decorated_B.res" id="20_fq0f7"]
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_lt7kh"]
+sample_partition_type = 1
+geometry_parsed_geometry_type = 1
+geometry_source_geometry_mode = 1
+filter_ledge_spans = true
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_dcl0p"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_mgpwu"]
+sky_material = SubResource("ProceduralSkyMaterial_dcl0p")
+
+[sub_resource type="Environment" id="Environment_203el"]
+background_mode = 2
+background_energy_multiplier = 0.1
+sky = SubResource("Sky_mgpwu")
+tonemap_mode = 2
+sdfgi_y_scale = 2
+glow_enabled = true
+volumetric_fog_density = 0.025
+volumetric_fog_length = 32.0
+
+[node name="Level" type="Node3D"]
+
+[node name="Dungeon" parent="." groups=["dungeon"] instance=ExtResource("1_k5f4k")]
+number_of_rooms = 8
+enemy_count = 30
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
+navigation_mesh = SubResource("NavigationMesh_lt7kh")
+navigation_layers = 3
+script = ExtResource("10_00k4y")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_203el")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+light_energy = 0.0
+shadow_enabled = true
+directional_shadow_blend_splits = true
+directional_shadow_max_distance = 200.0
+
+[node name="ItemSpawner" type="Node3D" parent="." groups=["navigation_mesh_source_group"]]
+script = ExtResource("3_6phgx")
+static_objects = Array[Mesh]([ExtResource("4_3a44l"), ExtResource("5_0cmrb"), ExtResource("6_pnhnk"), ExtResource("7_24uko"), ExtResource("8_gf56v"), ExtResource("9_6y3s5"), ExtResource("10_u0did"), ExtResource("11_53r2q"), ExtResource("12_luodc"), ExtResource("13_1cgv8"), ExtResource("14_hcs0j"), ExtResource("15_t205d"), ExtResource("16_idpk0"), ExtResource("17_dw52x"), ExtResource("18_ais7f"), ExtResource("19_re0q2"), ExtResource("20_fq0f7")])
+items_to_spawn = 50
+world_scale = 4.0

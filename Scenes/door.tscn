@@ -1,0 +1,149 @@
+[gd_scene load_steps=10 format=3 uid="uid://cyd53ughcbqkj"]
+
+[ext_resource type="ArrayMesh" uid="uid://cyjkxumahr77t" path="res://Models/Dungeon/Meshes/dungeon_wall_doorway_door.res" id="1_w6aom"]
+[ext_resource type="Script" uid="uid://cgt6uv3rtbvr6" path="res://Code/door_interact.gd" id="2_p0e35"]
+
+[sub_resource type="GDScript" id="GDScript_p0e35"]
+script/source = "extends NavigationLink3D
+@onready var area_3d = $\"../Door/Area3D\"
+
+func interact():
+	if area_3d.closed:
+		area_3d.interact()
+"
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w6aom"]
+size = Vector3(1.9912109, 2.774475, 0.27246094)
+
+[sub_resource type="Animation" id="Animation_xbivh"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_4yd6x"]
+resource_name = "close"
+step = 0.0333333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, -2.86234, 0), Vector3(0, -2.8382883, 0), Vector3(0, -2.7661335, 0), Vector3(0, -2.6458755, 0), Vector3(0, -2.4775143, 0), Vector3(0, -2.2610497, 0), Vector3(0, -1.9964821, 0), Vector3(0, -1.6838112, 0), Vector3(0, -1.3230369, 0), Vector3(0, -0.91415966, 0), Vector3(0, -0.45717907, 0), Vector3(0, -0.023653984, 0), Vector3(0, -0.25761056, 0), Vector3(0, -0.4434638, 0), Vector3(0, -0.58121395, 0), Vector3(0, -0.670861, 0), Vector3(0, -0.7124047, 0), Vector3(0, -0.7058451, 0), Vector3(0, -0.6511824, 0), Vector3(0, -0.5484164, 0), Vector3(0, -0.39754725, 0), Vector3(0, -0.19857502, 0), Vector3(0, -0.0230577, 0), Vector3(0, -0.12145066, 0), Vector3(0, -0.1717403, 0), Vector3(0, -0.17392683, 0), Vector3(0, -0.12801003, 0), Vector3(0, -0.033990383, 0), Vector3(0, -0.03498411, 0), Vector3(0, -0.041543722, 0), Vector3(0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0.2), Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_6dfbx"]
+resource_name = "open"
+step = 0.0333333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, -0.02405161, 0), Vector3(0, -0.09620644, 0), Vector3(0, -0.21646446, 0), Vector3(0, -0.38482577, 0), Vector3(0, -0.6012902, 0), Vector3(0, -0.86585784, 0), Vector3(0, -1.1785288, 0), Vector3(0, -1.5393031, 0), Vector3(0, -1.9481803, 0), Vector3(0, -2.405161, 0), Vector3(0, -2.838686, 0), Vector3(0, -2.6047294, 0), Vector3(0, -2.4188762, 0), Vector3(0, -2.281126, 0), Vector3(0, -2.191479, 0), Vector3(0, -2.1499352, 0), Vector3(0, -2.1564949, 0), Vector3(0, -2.2111576, 0), Vector3(0, -2.3139236, 0), Vector3(0, -2.4647927, 0), Vector3(0, -2.663765, 0), Vector3(0, -2.8392823, 0), Vector3(0, -2.7408893, 0), Vector3(0, -2.6905997, 0), Vector3(0, -2.6884131, 0), Vector3(0, -2.73433, 0), Vector3(0, -2.8283496, 0), Vector3(0, -2.8273559, 0), Vector3(0, -2.8207963, 0), Vector3(0, -2.86234, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0, 0.2)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_xbivh"]
+_data = {
+&"RESET": SubResource("Animation_xbivh"),
+&"close": SubResource("Animation_4yd6x"),
+&"open": SubResource("Animation_6dfbx")
+}
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p0e35"]
+size = Vector3(2.393, 3.029, 0.345)
+
+[node name="Door" type="Node3D"]
+
+[node name="NavigationLink3D" type="NavigationLink3D" parent="." groups=["interact"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 2)
+navigation_layers = 2
+start_position = Vector3(0, 0, -4)
+script = SubResource("GDScript_p0e35")
+
+[node name="Door" type="StaticBody3D" parent="."]
+collision_layer = 17
+collision_mask = 17
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Door"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.98278326, 1.3697205, 0)
+shape = SubResource("BoxShape3D_w6aom")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Door"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18278325, 0, 0)
+mesh = ExtResource("1_w6aom")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Door"]
+libraries = {
+&"": SubResource("AnimationLibrary_xbivh")
+}
+autoplay = "RESET"
+speed_scale = 2.0
+
+[node name="Area3D" type="Area3D" parent="Door" groups=["interact"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0)
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("2_p0e35")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Door/Area3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3379159, 0)
+shape = SubResource("BoxShape3D_p0e35")
+debug_color = Color(0.9415518, 9.529888e-06, 0.6122911, 0.41960785)
+
+[connection signal="animation_finished" from="Door/AnimationPlayer" to="Door/Area3D" method="_on_animation_player_animation_finished"]

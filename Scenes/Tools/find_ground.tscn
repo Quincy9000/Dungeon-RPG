@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://bmrd1mk40csjq"]
+
+[ext_resource type="Script" uid="uid://dx186vi2kui" path="res://Code/find_ground.gd" id="1_j0trb"]
+
+[node name="FindGround" type="RayCast3D" node_paths=PackedStringArray("target_move_to_ground")]
+target_position = Vector3(0, -1000, 0)
+script = ExtResource("1_j0trb")
+target_move_to_ground = NodePath("")

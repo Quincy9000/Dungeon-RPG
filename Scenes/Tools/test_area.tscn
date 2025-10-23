@@ -1,0 +1,177 @@
+[gd_scene load_steps=8 format=3 uid="uid://bsmdu3rlllcal"]
+
+[ext_resource type="Script" uid="uid://dv5k0ymak6xwm" path="res://Code/bake_nav.gd" id="1_u7wlb"]
+[ext_resource type="PackedScene" uid="uid://bnsb68kgqgrgd" path="res://Scenes/DungeonTiles/floor.tscn" id="2_d01hk"]
+[ext_resource type="PackedScene" uid="uid://cqh1c0oid2vn1" path="res://Scenes/DungeonTiles/wall.tscn" id="3_jybkn"]
+[ext_resource type="PackedScene" uid="uid://c3tabj83cdmky" path="res://Scenes/enemy.tscn" id="5_cgvmc"]
+[ext_resource type="PackedScene" uid="uid://psykiuvdwl0x" path="res://Scenes/DungeonTiles/doorwall.tscn" id="5_qhypb"]
+[ext_resource type="PackedScene" uid="uid://gtif6e0l5mvd" path="res://Scenes/player.tscn" id="6_qhypb"]
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_ikplr"]
+vertices = PackedVector3Array(-5.5, 0.54999995, -21.5, -5.5, 0.54999995, 5.5, 5.5, 0.54999995, 5.5, 5.5, 0.54999995, -21.5)
+polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1)]
+geometry_source_geometry_mode = 1
+
+[node name="TestingGrounds" type="Node3D"]
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
+navigation_mesh = SubResource("NavigationMesh_ikplr")
+script = ExtResource("1_u7wlb")
+
+[node name="Tiles" type="Node3D" parent="." groups=["navigation_mesh_source_group"]]
+
+[node name="Floor" parent="Tiles" instance=ExtResource("2_d01hk")]
+chance_for_treasure = 0
+
+[node name="Floor10" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+chance_for_treasure = 0
+
+[node name="Floor11" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -8)
+chance_for_treasure = 0
+
+[node name="Floor12" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -8)
+chance_for_treasure = 0
+
+[node name="Floor2" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 0)
+chance_for_treasure = 0
+
+[node name="Floor3" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+chance_for_treasure = 0
+
+[node name="Floor4" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4)
+chance_for_treasure = 0
+
+[node name="Floor5" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 4)
+chance_for_treasure = 0
+
+[node name="Floor6" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 4)
+chance_for_treasure = 0
+
+[node name="Floor22" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 8)
+chance_for_treasure = 0
+
+[node name="Floor23" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 8)
+chance_for_treasure = 0
+
+[node name="Floor24" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 8)
+chance_for_treasure = 0
+
+[node name="Floor25" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 12)
+chance_for_treasure = 0
+
+[node name="Floor26" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 12)
+chance_for_treasure = 0
+
+[node name="Floor27" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 12)
+chance_for_treasure = 0
+
+[node name="Floor28" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 16)
+chance_for_treasure = 0
+
+[node name="Floor29" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 16)
+chance_for_treasure = 0
+
+[node name="Floor30" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 16)
+chance_for_treasure = 0
+
+[node name="Floor7" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+chance_for_treasure = 0
+
+[node name="Floor8" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -4)
+chance_for_treasure = 0
+
+[node name="Floor9" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+chance_for_treasure = 0
+
+[node name="Floor13" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -12)
+chance_for_treasure = 0
+
+[node name="Floor14" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -12)
+chance_for_treasure = 0
+
+[node name="Floor15" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -12)
+chance_for_treasure = 0
+
+[node name="Floor16" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16)
+chance_for_treasure = 0
+
+[node name="Floor17" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -16)
+chance_for_treasure = 0
+
+[node name="Floor18" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -16)
+chance_for_treasure = 0
+
+[node name="Floor19" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -20)
+chance_for_treasure = 0
+
+[node name="Floor20" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -20)
+chance_for_treasure = 0
+
+[node name="Floor21" parent="Tiles" instance=ExtResource("2_d01hk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -20)
+chance_for_treasure = 0
+
+[node name="DoorWall" parent="Tiles" instance=ExtResource("5_qhypb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.1425495, 0, -10.292685)
+
+[node name="DoorWall2" parent="Tiles" instance=ExtResource("5_qhypb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8574505, 0, -10.292685)
+
+[node name="DoorWall3" parent="Tiles" instance=ExtResource("5_qhypb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.1425495, 0, 2.7073154)
+
+[node name="DoorWall4" parent="Tiles" instance=ExtResource("5_qhypb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8574505, 0, 2.7073154)
+
+[node name="Wall" parent="Tiles" instance=ExtResource("3_jybkn")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8, 0, -13)
+
+[node name="Wall2" parent="Tiles" instance=ExtResource("3_jybkn")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8, 0, -17)
+
+[node name="Wall3" parent="Tiles" instance=ExtResource("3_jybkn")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8, 0, -21)
+
+[node name="Wall4" parent="Tiles" instance=ExtResource("3_jybkn")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 4, 0, -24)
+
+[node name="Wall5" parent="Tiles" instance=ExtResource("3_jybkn")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -24)
+
+[node name="Wall6" parent="Tiles" instance=ExtResource("3_jybkn")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -4, 0, -24)
+
+[node name="Player" parent="." instance=ExtResource("6_qhypb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6969004, 11.594509)
+collision_mask = 5
+
+[node name="Enemy" parent="." instance=ExtResource("5_cgvmc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.8467903, -16.895864)

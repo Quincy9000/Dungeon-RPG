@@ -1,0 +1,42 @@
+[gd_scene load_steps=8 format=3 uid="uid://b6fivyhjjd24f"]
+
+[ext_resource type="Script" uid="uid://oao8ilnvxomh" path="res://Code/fog_gen.gd" id="1_7q7q3"]
+[ext_resource type="PackedScene" uid="uid://ds8gb8qh7ffoo" path="res://Scenes/fog.tscn" id="2_bi5fs"]
+[ext_resource type="PackedScene" uid="uid://dmbfp4w7wa8l8" path="res://Scenes/Tools/debug_cam.tscn" id="3_okq71"]
+[ext_resource type="PackedScene" uid="uid://gtif6e0l5mvd" path="res://Scenes/player.tscn" id="4_wosnj"]
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_wosnj"]
+vertices = PackedVector3Array(-99.5, 0.5, -99.5, -99.5, 0.5, 99.5, 99.5, 0.5, 99.5, 99.5, 0.5, -99.5)
+polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1)]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_bi5fs"]
+size = Vector2(200, 200)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_t3l2h"]
+data = PackedVector3Array(100, 0, 100, -100, 0, 100, 100, 0, -100, -100, 0, 100, -100, 0, -100, 100, 0, -100)
+
+[node name="Node3D" type="Node3D"]
+
+[node name="Fog" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -95.482376, 3, -94.53066)
+script = ExtResource("1_7q7q3")
+width = 20
+height = 20
+fog = ExtResource("2_bi5fs")
+
+[node name="Camera3D" parent="." instance=ExtResource("3_okq71")]
+
+[node name="Player" parent="." instance=ExtResource("4_wosnj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.54082155, 0)
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
+navigation_mesh = SubResource("NavigationMesh_wosnj")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D"]
+mesh = SubResource("PlaneMesh_bi5fs")
+skeleton = NodePath("../..")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/MeshInstance3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/MeshInstance3D/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_t3l2h")

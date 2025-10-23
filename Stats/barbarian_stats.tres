@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Stats" load_steps=2 format=3 uid="uid://dc5858hcgp7qg"]
+
+[ext_resource type="Script" uid="uid://c2uvwfbmk3ro5" path="res://Code/character_stats.gd" id="1_uh253"]
+
+[resource]
+script = ExtResource("1_uh253")
+attack_speed = 1.2
+turn_speed = 20.0
+max_damage = 15
+health_regeneration = 0.0
+crit_chance = 25
+team = "player"
+metadata/_custom_type_script = "uid://c2uvwfbmk3ro5"

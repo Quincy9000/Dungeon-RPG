@@ -1,0 +1,57 @@
+[gd_scene load_steps=10 format=3 uid="uid://cjrx0be5y8c8f"]
+
+[ext_resource type="Script" uid="uid://bd54settv6d28" path="res://Code/debug_cam.gd" id="1_a202f"]
+[ext_resource type="Script" uid="uid://bpbhcwmll2ktd" path="res://Code/BSP.gd" id="1_noarx"]
+[ext_resource type="MeshLibrary" uid="uid://l6sb20g0qc67" path="res://Models/Dungeon/dungeon_floors.tres" id="3_a0tk4"]
+[ext_resource type="MeshLibrary" uid="uid://paa6bikgmble" path="res://Models/Dungeon/dungeon_walls.tres" id="4_r3fl7"]
+[ext_resource type="Script" uid="uid://dv5k0ymak6xwm" path="res://Code/bake_nav.gd" id="5_jka67"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_noarx"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_a0tk4"]
+sky_material = SubResource("ProceduralSkyMaterial_noarx")
+
+[sub_resource type="Environment" id="Environment_r3fl7"]
+background_mode = 2
+sky = SubResource("Sky_a0tk4")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_r3fl7"]
+sample_partition_type = 1
+geometry_parsed_geometry_type = 0
+geometry_source_geometry_mode = 2
+
+[node name="Node3D" type="Node3D" node_paths=PackedStringArray("nav")]
+script = ExtResource("1_noarx")
+nav = NodePath("NavigationRegion3D")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_r3fl7")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
+navigation_mesh = SubResource("NavigationMesh_r3fl7")
+script = ExtResource("5_jka67")
+bake_on_start = false
+
+[node name="Floors" type="GridMap" parent="." groups=["navigation_mesh_source_group"]]
+mesh_library = ExtResource("3_a0tk4")
+cell_center_y = false
+bake_navigation = true
+
+[node name="Walls" type="GridMap" parent="."]
+mesh_library = ExtResource("4_r3fl7")
+cell_size = Vector3(4, 2, 4)
+cell_center_y = false
+collision_layer = 2
+collision_mask = 3
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.83550066, 0.54948956, 0, -0.54948956, 0.83550066, 169.7637, 77.210014, 191.29446)
+script = ExtResource("1_a202f")

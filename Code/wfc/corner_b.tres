@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="WFCTileData" load_steps=3 format=3 uid="uid://bud4t4m3pnlp3"]
+
+[ext_resource type="PackedScene" uid="uid://ckwj1eq5vetf7" path="res://Scenes/DungeonTiles/corner.tscn" id="1_gr4ho"]
+[ext_resource type="Script" uid="uid://cakh7g57uvl5f" path="res://Code/wfc/wfc_tile_data.gd" id="2_5a7uh"]
+
+[resource]
+script = ExtResource("2_5a7uh")
+scene = ExtResource("1_gr4ho")
+n = 2
+s = 1
+e = 1
+w = 2
+angle = 90.0
+metadata/_custom_type_script = "uid://cakh7g57uvl5f"

@@ -1,0 +1,75 @@
+[gd_scene load_steps=8 format=3 uid="uid://bhemj06phjf41"]
+
+[ext_resource type="Material" uid="uid://erb81v38eiac" path="res://Shaders/Gold/gold.tres" id="1_d4s43"]
+[ext_resource type="Script" uid="uid://0l4oeug1oler" path="res://Code/player_get_coin.gd" id="2_ev4ma"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_ev4ma"]
+friction = 0.0
+
+[sub_resource type="GDScript" id="GDScript_ev4ma"]
+script/source = "extends RigidBody3D
+
+func _ready():
+	set_process(false)
+
+func become_magnetic():
+	set_process(true)
+
+func _process(delta):
+	var player = get_tree().get_first_node_in_group(\"player\")
+	if not player:
+		return
+		
+	linear_velocity = global_position.direction_to(player.global_position) * 0.8
+
+func _on_timer_timeout():
+	become_magnetic()
+"
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_ev4ma"]
+height = 0.135
+radius = 0.19
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_13x2q"]
+top_radius = 0.185
+bottom_radius = 0.185
+height = 0.105
+radial_segments = 8
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_d4s43"]
+radius = 0.8
+
+[node name="Gold" type="RigidBody3D"]
+mass = 2.0
+physics_material_override = SubResource("PhysicsMaterial_ev4ma")
+gravity_scale = 2.0
+script = SubResource("GDScript_ev4ma")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("CylinderShape3D_ev4ma")
+debug_color = Color(0.9190574, 6.6901746e-05, 0.7017422, 0.41960785)
+debug_fill = false
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("CylinderMesh_13x2q")
+surface_material_override/0 = ExtResource("1_d4s43")
+
+[node name="Area3D" type="Area3D" parent="."]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2_ev4ma")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+shape = SubResource("SphereShape3D_d4s43")
+disabled = true
+debug_color = Color(2.0214916e-06, 0.5928101, 0.7414401, 0.41960785)
+debug_fill = false
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 0.6
+one_shot = true
+autostart = true
+
+[connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="Timer" to="Area3D" method="_on_timer_timeout"]

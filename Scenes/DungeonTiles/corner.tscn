@@ -1,0 +1,30 @@
+[gd_scene load_steps=4 format=3 uid="uid://ckwj1eq5vetf7"]
+
+[ext_resource type="ArrayMesh" uid="uid://t5yuisixhe3l" path="res://Models/Dungeon/Meshes/dungeon_wall_corner.res" id="1_limi4"]
+[ext_resource type="PackedScene" uid="uid://bnsb68kgqgrgd" path="res://Scenes/DungeonTiles/floor.tscn" id="2_fkep8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2yvqr"]
+size = Vector3(2, 4, 1)
+
+[node name="Corner" type="Node3D"]
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_limi4")
+skeleton = NodePath("../..")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D2"]
+collision_layer = 16
+collision_mask = 16
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D2/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 2, 0)
+shape = SubResource("BoxShape3D_2yvqr")
+debug_fill = false
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="MeshInstance3D2/StaticBody3D"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.3711395e-08, 2, 1)
+shape = SubResource("BoxShape3D_2yvqr")
+debug_fill = false
+
+[node name="Floor" parent="." instance=ExtResource("2_fkep8")]
+chance_for_treasure = 0

@@ -1,0 +1,169 @@
+[gd_scene load_steps=24 format=3 uid="uid://c7smxldpyvbyf"]
+
+[ext_resource type="PackedScene" uid="uid://dmbfp4w7wa8l8" path="res://Scenes/Tools/debug_cam.tscn" id="1_pm4gb"]
+[ext_resource type="Script" uid="uid://dioaxdo7ljiki" path="res://Code/wfc/wfc_node.gd" id="1_x266l"]
+[ext_resource type="Resource" uid="uid://dy1i4qgjnlbvr" path="res://Code/wfc/floor_a.tres" id="2_r5b2n"]
+[ext_resource type="Script" uid="uid://cakh7g57uvl5f" path="res://Code/wfc/wfc_tile_data.gd" id="2_w8bbq"]
+[ext_resource type="Resource" uid="uid://8x5jrqbrwv77" path="res://Code/wfc/wall_a.tres" id="3_i88gx"]
+[ext_resource type="Resource" uid="uid://duj172yafjnto" path="res://Code/wfc/wall_b.tres" id="4_1xfdt"]
+[ext_resource type="Resource" uid="uid://bxj1qg0bcds1m" path="res://Code/wfc/wall_c.tres" id="5_oap15"]
+[ext_resource type="Resource" uid="uid://ysic1ltiieil" path="res://Code/wfc/wall_d.tres" id="6_muial"]
+[ext_resource type="Resource" uid="uid://1g3vthg3oad2" path="res://Code/wfc/corner_a.tres" id="7_cvjbq"]
+[ext_resource type="Resource" uid="uid://bud4t4m3pnlp3" path="res://Code/wfc/corner_b.tres" id="8_rg36t"]
+[ext_resource type="Resource" uid="uid://c2pvf64q47mrk" path="res://Code/wfc/corner_c.tres" id="9_1dwew"]
+[ext_resource type="Resource" uid="uid://bhafk2o5ytgg5" path="res://Code/wfc/corner_d.tres" id="10_p7hbe"]
+[ext_resource type="Resource" uid="uid://kjrorcayq822" path="res://Code/wfc/cross_a.tres" id="11_rg36t"]
+[ext_resource type="Resource" uid="uid://cbanhhvsckt30" path="res://Code/wfc/tsplit_a.tres" id="12_a4x6o"]
+[ext_resource type="Resource" uid="uid://dh0bi7x77ttbc" path="res://Code/wfc/tsplit_b.tres" id="13_w8bbq"]
+[ext_resource type="Resource" uid="uid://btqdd5rguwyfs" path="res://Code/wfc/tsplit_c.tres" id="14_xhpx7"]
+[ext_resource type="Resource" uid="uid://g12gsrxe37qj" path="res://Code/wfc/tsplit_d.tres" id="15_m7kfx"]
+
+[sub_resource type="GDScript" id="GDScript_ji1hl"]
+script/source = "extends Node3D
+
+@onready var template: Node3D = $WFCNode
+@onready var parent_node: Node3D = $WFCNodes
+
+@export var width: int = 10
+@export var height: int = 10
+@export var size: int = 4
+
+var first_node = -1
+
+func _ready():
+	$Camera3D.position = Vector3(width/2. * size, 20., height*size)
+	for z in height:
+		for x in width:
+			var n = template.duplicate()
+			n.position = Vector3(x, 0, z) * size
+			parent_node.add_child(n)
+			n.show()
+			
+	first_node = randi_range(0, parent_node.get_children().size()-1)
+	var node: WFCNode = parent_node.get_child(0)
+	node.pick_one_random()
+	
+	#get_least_entropy_cells().pick_random().pick_one_random()
+	propagate()
+	
+func get_neighbors(x, z):
+	var n_node: WFCNode = null
+	var s_node: WFCNode = null
+	var e_node: WFCNode = null
+	var w_node: WFCNode = null
+	
+	if x-1 >= 0:
+		w_node = parent_node.get_child((z * height) + x-1)
+	if z-1 >= 0:
+		n_node = parent_node.get_child((z-1 * height) + x)
+		
+	if z+1 < height:
+		s_node = parent_node.get_child((z+1 * height) + x)
+	if x+1 < width:
+		e_node = parent_node.get_child((z * height) + x+1)
+		
+	var d = {}
+	if n_node:
+		d[\"n\"] = n_node
+	if e_node:
+		d[\"e\"] = e_node
+	if s_node:
+		d[\"s\"] = s_node
+	if w_node:
+		d[\"w\"] = w_node
+	
+	return d
+
+func is_collapsed():
+	for c in parent_node.get_children():
+		if not c.done:
+			return false
+	return true
+
+func get_least_entropy_cells() -> Array[Node]:
+	var least_entropy = (parent_node.get_children().duplicate())
+	least_entropy = least_entropy.filter(func(a: WFCNode):
+		return not a.collapsed
+	)
+	least_entropy.sort_custom(func(a:WFCNode,b:WFCNode): 
+		return a.options.size() - b.options.size()
+	)
+	var length = least_entropy[0].options.size()
+	var stop = 0
+	for i in least_entropy.size():
+		if least_entropy[i].options.size() > length:
+			stop = i
+	
+	return (least_entropy as Array[Node]).slice(stop)
+
+func check_valid(options: Array, valid: Array):
+	for i in range(len(options)):
+		if not valid.has(options[i]):
+			options.erase(options[i])
+			
+	print(options)
+
+func propagate():
+	#for z in height:
+		#for x in width:
+	#var cell: WFCNode = parent_node.get_child(z * height + x)
+	var cell: WFCNode = parent_node.get_child(1)
+	if not cell.collapsed:
+		var neighbors = get_neighbors(1, 0)
+		var options = [0, 1, 2]
+		if \"w\" in neighbors:
+			var south_cell = neighbors[\"w\"]
+			for option: WFCTileData in south_cell.options:
+				var sides = option.get_sides()
+				check_valid(options, sides)
+				
+					
+#func _process(delta):
+	#if is_collapsed():
+		#set_process(false)
+		#return
+"
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_pm4gb"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_x266l"]
+sky_material = SubResource("ProceduralSkyMaterial_pm4gb")
+
+[sub_resource type="Environment" id="Environment_r5b2n"]
+background_mode = 2
+sky = SubResource("Sky_x266l")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="SphereMesh" id="SphereMesh_ji1hl"]
+radial_segments = 16
+rings = 8
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pm4gb"]
+albedo_color = Color(1.347661e-06, 0.54243016, 0.7188299, 1)
+
+[node name="WFCScene" type="Node3D"]
+script = SubResource("GDScript_ji1hl")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_r5b2n")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="WFCNode" type="Node3D" parent="."]
+visible = false
+script = ExtResource("1_x266l")
+options = Array[ExtResource("2_w8bbq")]([ExtResource("7_cvjbq"), ExtResource("8_rg36t"), ExtResource("9_1dwew"), ExtResource("10_p7hbe"), ExtResource("11_rg36t"), ExtResource("2_r5b2n"), ExtResource("12_a4x6o"), ExtResource("13_w8bbq"), ExtResource("14_xhpx7"), ExtResource("15_m7kfx"), ExtResource("3_i88gx"), ExtResource("4_1xfdt"), ExtResource("5_oap15"), ExtResource("6_muial")])
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="WFCNode"]
+mesh = SubResource("SphereMesh_ji1hl")
+surface_material_override/0 = SubResource("StandardMaterial3D_pm4gb")
+
+[node name="WFCNodes" type="Node3D" parent="."]
+
+[node name="Camera3D" parent="." instance=ExtResource("1_pm4gb")]
+transform = Transform3D(1, 0, 0, 0, 0.57708824, 0.81668186, 0, -0.81668186, 0.57708824, 16.55632, 24.294674, 44.23467)

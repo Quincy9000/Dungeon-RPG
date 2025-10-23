@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://b66xbd0kxhctk"]
+
+[ext_resource type="Script" uid="uid://bd54settv6d28" path="res://Code/debug_cam.gd" id="2_y10wn"]
+[ext_resource type="PackedScene" uid="uid://cnitutehfyshb" path="res://Scenes/Tools/wfc_gen.tscn" id="3_1icd1"]
+
+[node name="Node3D" type="Node3D"]
+
+[node name="Camera3D" type="Camera3D" parent="."]
+script = ExtResource("2_y10wn")
+
+[node name="WFCGen" parent="." instance=ExtResource("3_1icd1")]
+width = null
+length = null

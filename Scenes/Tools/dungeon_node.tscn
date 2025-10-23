@@ -1,0 +1,18 @@
+[gd_scene load_steps=6 format=3 uid="uid://yl7l0tfmtc4c"]
+
+[ext_resource type="Script" uid="uid://q7v5cqpywg4o" path="res://Code/WFCNode.gd" id="1_klptc"]
+[ext_resource type="PackedScene" uid="uid://dnqwqprrn4q45" path="res://Scenes/DungeonTiles/dungeon_wall.tscn" id="2_rsuld"]
+[ext_resource type="PackedScene" uid="uid://dk8gc30vbbglj" path="res://Scenes/DungeonTiles/dungeon_corner.tscn" id="3_ia4tp"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_rsuld"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ia4tp"]
+albedo_color = Color(0.69497114, 0.002728821, 0.9335525, 1)
+
+[node name="DungeonNode" type="Node3D"]
+script = ExtResource("1_klptc")
+tiles = Array[PackedScene]([ExtResource("2_rsuld"), ExtResource("3_ia4tp")])
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("SphereMesh_rsuld")
+surface_material_override/0 = SubResource("StandardMaterial3D_ia4tp")

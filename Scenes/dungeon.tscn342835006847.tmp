@@ -1,0 +1,30 @@
+[gd_scene load_steps=6 format=3 uid="uid://vii6ty4kru6i"]
+
+[ext_resource type="Script" uid="uid://clvy4uo3ou8c1" path="res://Code/gen_dungeon.gd" id="1_dakn4"]
+[ext_resource type="PackedScene" uid="uid://dmbfp4w7wa8l8" path="res://Scenes/Tools/debug_cam.tscn" id="2_dakn4"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_dakn4"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_lt7kh"]
+sky_material = SubResource("ProceduralSkyMaterial_dakn4")
+
+[sub_resource type="Environment" id="Environment_l3tba"]
+background_mode = 2
+sky = SubResource("Sky_lt7kh")
+tonemap_mode = 2
+glow_enabled = true
+
+[node name="Dungeon" type="Node3D"]
+script = ExtResource("1_dakn4")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_l3tba")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Camera3D" parent="." instance=ExtResource("2_dakn4")]
+transform = Transform3D(1, 0, 0, 0, 0.8229778, 0.5680736, 0, -0.5680736, 0.8229778, 0, 3.1319633, 5.9216127)

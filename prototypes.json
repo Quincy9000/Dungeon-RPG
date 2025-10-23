@@ -1,0 +1,74 @@
+{
+    "prototypes": [
+        {
+            "mesh": "-1",
+            "rotation": 0,
+            "sockets": {
+                "posx": "-1",
+                "negx": "-1",
+                "posz": "-1",
+                "negz": "-1" 
+            }
+        },
+            {
+            "mesh": "res://Scenes/DungeonTiles/wall_a.tscn",
+            "rotation": 0,
+            "sockets": {
+                "posx": "1",
+                "negx": "1",
+                "posz": "-1",
+                "negz": "-1" 
+            }
+        },
+        {
+            "mesh": "res://Scenes/DungeonTiles/wall_b.tscn",
+            "rotation": 1,
+            "sockets": {
+                "posx": "-1",
+                "negx": "-1",
+                "posz": "1",
+                "negz": "1" 
+            }
+        },
+        {
+            "mesh": "res://Scenes/DungeonTiles/corner_a.tscn",
+            "rotation": 0,
+            "sockets": {
+                "posx": "1",
+                "negx": "-1",
+                "posz": "1",
+                "negz": "-1" 
+            }
+        },
+        {
+            "mesh": "res://Scenes/DungeonTiles/corner_b.tscn",
+            "rotation": 1,
+            "sockets": {
+                "posx": "-1",
+                "negx": "1",
+                "posz": "1",
+                "negz": "-1" 
+            }
+        },
+        {
+            "mesh": "res://Scenes/DungeonTiles/corner_c.tscn",
+            "rotation": 3,
+            "sockets": {
+                "posx": "1",
+                "negx": "-1",
+                "posz": "-1",
+                "negz": "1" 
+            }
+        },
+        {
+            "mesh": "res://Scenes/DungeonTiles/corner_d.tscn",
+            "rotation": 2,
+            "sockets": {
+                "posx": "-1",
+                "negx": "1",
+                "posz": "-1",
+                "negz": "1" 
+            }               
+        }
+    ]
+}

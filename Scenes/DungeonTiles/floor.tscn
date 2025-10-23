@@ -1,0 +1,45 @@
+[gd_scene load_steps=14 format=3 uid="uid://bnsb68kgqgrgd"]
+
+[ext_resource type="Script" uid="uid://s8tblvgw4sm2" path="res://Code/spawn_object.gd" id="1_2nsgv"]
+[ext_resource type="ArrayMesh" uid="uid://r6shvu72t040" path="res://Models/Dungeon/Meshes/dungeon_floor_tile_small.res" id="1_fkuo6"]
+[ext_resource type="ArrayMesh" uid="uid://80yag1kvdiur" path="res://Models/Dungeon/Meshes/dungeon_barrel_large.res" id="2_32uyd"]
+[ext_resource type="ArrayMesh" uid="uid://0fgtasigi006" path="res://Models/Dungeon/Meshes/dungeon_barrel_large_decorated.res" id="3_gbfc7"]
+[ext_resource type="ArrayMesh" uid="uid://dap4ve1p1g1px" path="res://Models/Dungeon/Meshes/dungeon_barrel_small.res" id="4_8s8hb"]
+[ext_resource type="ArrayMesh" uid="uid://cvig0lwfpdas2" path="res://Models/Dungeon/Meshes/dungeon_barrel_small_stack.res" id="5_e88vs"]
+[ext_resource type="ArrayMesh" uid="uid://oghrsu7wireo" path="res://Models/Dungeon/Meshes/dungeon_box_large.res" id="6_2hnff"]
+[ext_resource type="ArrayMesh" uid="uid://dw13lx8ab6trd" path="res://Models/Dungeon/Meshes/dungeon_box_small.res" id="7_r24t0"]
+[ext_resource type="ArrayMesh" uid="uid://wdwm4ktsh2gm" path="res://Models/Dungeon/Meshes/dungeon_box_small_decorated.res" id="8_dmtcr"]
+[ext_resource type="ArrayMesh" uid="uid://chvsfrfoay0ru" path="res://Models/Dungeon/Meshes/dungeon_box_stacked.res" id="9_3w2fl"]
+[ext_resource type="ArrayMesh" uid="uid://cp06b5tqalw27" path="res://Models/Dungeon/Meshes/dungeon_bucket.res" id="10_is8ui"]
+[ext_resource type="ArrayMesh" uid="uid://dqtuhjdf01jaf" path="res://Models/Dungeon/Meshes/dungeon_crates_stacked.res" id="11_acwi8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ew4kc"]
+size = Vector3(4, 1, 4)
+
+[node name="Floor" type="Node3D"]
+script = ExtResource("1_2nsgv")
+objects = Array[Mesh]([ExtResource("2_32uyd"), ExtResource("3_gbfc7"), ExtResource("4_8s8hb"), ExtResource("5_e88vs"), ExtResource("6_2hnff"), ExtResource("7_r24t0"), ExtResource("8_dmtcr"), ExtResource("9_3w2fl"), ExtResource("10_is8ui"), ExtResource("11_acwi8")])
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
+mesh = ExtResource("1_fkuo6")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -1)
+mesh = ExtResource("1_fkuo6")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
+mesh = ExtResource("1_fkuo6")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
+mesh = ExtResource("1_fkuo6")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, -0.45000002, 1)
+shape = SubResource("BoxShape3D_ew4kc")
+debug_fill = false

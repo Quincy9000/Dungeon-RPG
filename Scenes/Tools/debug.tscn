@@ -1,0 +1,55 @@
+[gd_scene load_steps=23 format=3 uid="uid://b4ogyiggvv1xj"]
+
+[ext_resource type="PackedScene" uid="uid://hyu8cgfc8ak1" path="res://Scenes/Tools/dungeon_gen.tscn" id="1_d7stq"]
+[ext_resource type="PackedScene" uid="uid://dmbfp4w7wa8l8" path="res://Scenes/Tools/debug_cam.tscn" id="2_ne74q"]
+[ext_resource type="Script" uid="uid://c5m5kx32r8usi" path="res://Code/item_spawner.gd" id="3_qbdvi"]
+[ext_resource type="ArrayMesh" uid="uid://80yag1kvdiur" path="res://Models/Dungeon/Meshes/dungeon_barrel_large.res" id="4_khojt"]
+[ext_resource type="ArrayMesh" uid="uid://0fgtasigi006" path="res://Models/Dungeon/Meshes/dungeon_barrel_large_decorated.res" id="5_3idx0"]
+[ext_resource type="ArrayMesh" uid="uid://dap4ve1p1g1px" path="res://Models/Dungeon/Meshes/dungeon_barrel_small.res" id="6_x12ya"]
+[ext_resource type="ArrayMesh" uid="uid://cvig0lwfpdas2" path="res://Models/Dungeon/Meshes/dungeon_barrel_small_stack.res" id="7_xaeo6"]
+[ext_resource type="ArrayMesh" uid="uid://oghrsu7wireo" path="res://Models/Dungeon/Meshes/dungeon_box_large.res" id="8_y8bhn"]
+[ext_resource type="ArrayMesh" uid="uid://dw13lx8ab6trd" path="res://Models/Dungeon/Meshes/dungeon_box_small.res" id="9_nbijw"]
+[ext_resource type="ArrayMesh" uid="uid://wdwm4ktsh2gm" path="res://Models/Dungeon/Meshes/dungeon_box_small_decorated.res" id="10_n3613"]
+[ext_resource type="ArrayMesh" uid="uid://chvsfrfoay0ru" path="res://Models/Dungeon/Meshes/dungeon_box_stacked.res" id="11_6i71x"]
+[ext_resource type="ArrayMesh" uid="uid://cp06b5tqalw27" path="res://Models/Dungeon/Meshes/dungeon_bucket.res" id="12_fp3qf"]
+[ext_resource type="ArrayMesh" uid="uid://d2xs471ys5ipu" path="res://Models/Dungeon/Meshes/dungeon_bucket_pickaxes.res" id="13_lw2ty"]
+[ext_resource type="ArrayMesh" uid="uid://bek3ayh5xxi8g" path="res://Models/Dungeon/Meshes/dungeon_rocks.res" id="14_y5w0j"]
+[ext_resource type="ArrayMesh" uid="uid://226k7upvk53s" path="res://Models/Dungeon/Meshes/dungeon_rocks_small.res" id="15_4x0u3"]
+[ext_resource type="ArrayMesh" uid="uid://bwqycgxv77cb0" path="res://Models/Dungeon/Meshes/dungeon_rubble_half.res" id="16_fp5nu"]
+[ext_resource type="ArrayMesh" uid="uid://4btebygac7el" path="res://Models/Dungeon/Meshes/dungeon_rubble_large.res" id="17_ydvim"]
+[ext_resource type="ArrayMesh" uid="uid://darqydema2sy2" path="res://Models/Dungeon/Meshes/dungeon_stool.res" id="18_kwubt"]
+[ext_resource type="ArrayMesh" uid="uid://dsniq0xpv5axc" path="res://Models/Dungeon/Meshes/dungeon_stool_round.res" id="19_cf87e"]
+[ext_resource type="ArrayMesh" uid="uid://dsp32nxfj66xq" path="res://Models/Dungeon/Meshes/dungeon_table_medium_tablecloth_decorated_B.res" id="20_q41hi"]
+[ext_resource type="Script" uid="uid://dv5k0ymak6xwm" path="res://Code/bake_nav.gd" id="21_khojt"]
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_3idx0"]
+sample_partition_type = 1
+geometry_parsed_geometry_type = 1
+geometry_source_geometry_mode = 1
+filter_ledge_spans = true
+
+[node name="Debug" type="Node3D"]
+
+[node name="Camera3D" parent="." instance=ExtResource("2_ne74q")]
+transform = Transform3D(1, 0, 0, 0, 0.8964864, 0.4430712, 0, -0.4430712, 0.8964864, 287.02655, 19.525743, 195.50887)
+current = true
+
+[node name="Dungeon" parent="." groups=["dungeon"] instance=ExtResource("1_d7stq")]
+spawn_player = false
+width = 50
+length = 50
+room_size_min = 6
+room_size_max = 10
+number_of_rooms = 2
+enemy_count = 3
+
+[node name="ItemSpawner" type="Node3D" parent="." groups=["navigation_mesh_source_group"]]
+script = ExtResource("3_qbdvi")
+static_objects = Array[Mesh]([ExtResource("4_khojt"), ExtResource("5_3idx0"), ExtResource("6_x12ya"), ExtResource("7_xaeo6"), ExtResource("8_y8bhn"), ExtResource("9_nbijw"), ExtResource("10_n3613"), ExtResource("11_6i71x"), ExtResource("12_fp3qf"), ExtResource("13_lw2ty"), ExtResource("14_y5w0j"), ExtResource("15_4x0u3"), ExtResource("16_fp5nu"), ExtResource("17_ydvim"), ExtResource("18_kwubt"), ExtResource("19_cf87e"), ExtResource("20_q41hi")])
+items_to_spawn = 10
+world_scale = 4.0
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
+navigation_mesh = SubResource("NavigationMesh_3idx0")
+navigation_layers = 3
+script = ExtResource("21_khojt")

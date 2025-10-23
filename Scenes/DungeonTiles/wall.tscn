@@ -1,0 +1,38 @@
+[gd_scene load_steps=6 format=3 uid="uid://cqh1c0oid2vn1"]
+
+[ext_resource type="ArrayMesh" uid="uid://cro8sqvevupq" path="res://Models/Dungeon/Meshes/dungeon_wall.res" id="1_5ydak"]
+[ext_resource type="ArrayMesh" uid="uid://cd8kd7lvdfql1" path="res://Models/Dungeon/Meshes/dungeon_torch_lit.res" id="3_jfwf6"]
+[ext_resource type="PackedScene" uid="uid://bnsb68kgqgrgd" path="res://Scenes/DungeonTiles/floor.tscn" id="4_0eqql"]
+[ext_resource type="Script" uid="uid://d1jon78kjc185" path="res://Code/chance_to_delete.gd" id="4_oq5jg"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_67yoe"]
+size = Vector3(4, 4, 1)
+
+[node name="Wall" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_5ydak")
+skeleton = NodePath("../..")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+collision_layer = 16
+collision_mask = 16
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/StaticBody3D"]
+shape = SubResource("BoxShape3D_67yoe")
+debug_fill = false
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+transform = Transform3D(-1, 0, 8.742278e-08, -3.259347e-08, 0.9279013, -0.37282583, -8.111971e-08, -0.37282583, -0.9279013, 0, 2.0621498, -0.36065018)
+mesh = ExtResource("3_jfwf6")
+script = ExtResource("4_oq5jg")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="MeshInstance3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.6109465e-09, 0.68295527, 0.08705878)
+light_color = Color(1, 0.48835546, 0.23978335, 1)
+omni_range = 30.0
+omni_attenuation = 2.0
+
+[node name="Floor" parent="." instance=ExtResource("4_0eqql")]
+chance_for_treasure = 0

@@ -1,0 +1,92 @@
+[gd_scene load_steps=10 format=3 uid="uid://dnh8dag5f0aaw"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h5t7b"]
+albedo_color = Color(0.25339812, 0.8868807, 0.99999994, 1)
+emission_enabled = true
+emission = Color(0.25490198, 0.8862745, 1, 1)
+emission_energy_multiplier = 2.0
+
+[sub_resource type="SphereMesh" id="SphereMesh_llpsq"]
+material = SubResource("StandardMaterial3D_h5t7b")
+radial_segments = 15
+rings = 8
+
+[sub_resource type="GDScript" id="GDScript_x6330"]
+script/source = "extends MeshInstance3D
+
+@export var speed = 10
+
+func _process(delta):
+	global_position += global_basis.z * delta * speed
+
+func _on_timer_timeout():
+	queue_free()
+"
+
+[sub_resource type="Curve" id="Curve_1cm4k"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_jayq0"]
+curve = SubResource("Curve_1cm4k")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_n3rjc"]
+emission_shape = 2
+emission_sphere_radius = 0.5
+direction = Vector3(1, 0, 1)
+spread = 180.0
+initial_velocity_min = -0.25
+initial_velocity_max = 3.0
+gravity = Vector3(0, 0, 0)
+scale_min = 0.049999997
+scale_max = 0.59999996
+scale_curve = SubResource("CurveTexture_jayq0")
+
+[sub_resource type="SphereMesh" id="SphereMesh_ld8vr"]
+material = SubResource("StandardMaterial3D_h5t7b")
+
+[sub_resource type="GDScript" id="GDScript_y5ncj"]
+script/source = "extends Area3D
+
+@onready var model: Model = $\"../..\"
+
+func _on_body_entered(body):
+	if body is StaticBody3D:
+		get_parent().queue_free()
+	elif body.is_in_group(\"player\"):
+		body.hit(model.stats)
+		get_parent().queue_free()
+"
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_y5ncj"]
+
+[node name="MagicOrb" type="MeshInstance3D"]
+transparency = 0.5
+mesh = SubResource("SphereMesh_llpsq")
+script = SubResource("GDScript_x6330")
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="."]
+amount = 50
+lifetime = 2.0
+randomness = 0.24
+process_material = SubResource("ParticleProcessMaterial_n3rjc")
+draw_pass_1 = SubResource("SphereMesh_ld8vr")
+
+[node name="Area3D" type="Area3D" parent="."]
+collision_mask = 7
+script = SubResource("GDScript_y5ncj")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+shape = SubResource("SphereShape3D_y5ncj")
+debug_color = Color(0.864423, 0.0006054848, 0.86594003, 0.41960785)
+debug_fill = false
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 5.0
+autostart = true
+
+[node name="OmniLight3D" type="OmniLight3D" parent="."]
+light_color = Color(0.25490198, 0.8862745, 1, 1)
+
+[connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

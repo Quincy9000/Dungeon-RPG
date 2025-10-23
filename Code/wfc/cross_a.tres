@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="WFCTileData" load_steps=3 format=3 uid="uid://kjrorcayq822"]
+
+[ext_resource type="PackedScene" uid="uid://bd5q0aene0bec" path="res://Scenes/DungeonTiles/crossing.tscn" id="1_kdi00"]
+[ext_resource type="Script" uid="uid://cakh7g57uvl5f" path="res://Code/wfc/wfc_tile_data.gd" id="2_c012w"]
+
+[resource]
+script = ExtResource("2_c012w")
+scene = ExtResource("1_kdi00")
+n = 1
+s = 1
+e = 1
+w = 1
+metadata/_custom_type_script = "uid://cakh7g57uvl5f"

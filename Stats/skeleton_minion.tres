@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Stats" load_steps=2 format=3 uid="uid://dvq1jpvdtb20v"]
+
+[ext_resource type="Script" uid="uid://c2uvwfbmk3ro5" path="res://Code/character_stats.gd" id="1_wnqmi"]
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("1_wnqmi")
+attack_speed = 1.3
+health = 60.0
+max_health = 60.0
+min_damage = 5
+posture = 1
+max_posture = 1
+hesitation = 0.1
+field_of_view = 120.0
+value = 10
+metadata/_custom_type_script = "uid://c2uvwfbmk3ro5"

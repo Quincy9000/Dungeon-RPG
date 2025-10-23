@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3 uid="uid://bban30d1g10iy"]
+
+[ext_resource type="Script" uid="uid://dtojem5phvbch" path="res://Code/dmg_text.gd" id="1_0h424"]
+[ext_resource type="FontFile" uid="uid://dh4eibh2edyn4" path="res://UI/Fonts/m5x7.ttf" id="2_24vr5"]
+
+[node name="DmgText" type="Node3D"]
+script = ExtResource("1_0h424")
+font = ExtResource("2_24vr5")

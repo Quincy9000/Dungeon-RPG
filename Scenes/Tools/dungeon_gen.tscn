@@ -1,0 +1,31 @@
+[gd_scene load_steps=12 format=3 uid="uid://hyu8cgfc8ak1"]
+
+[ext_resource type="Script" uid="uid://clvy4uo3ou8c1" path="res://Code/gen_dungeon.gd" id="1_frb76"]
+[ext_resource type="PackedScene" uid="uid://bnsb68kgqgrgd" path="res://Scenes/DungeonTiles/floor.tscn" id="2_umowm"]
+[ext_resource type="PackedScene" uid="uid://cqh1c0oid2vn1" path="res://Scenes/DungeonTiles/wall.tscn" id="3_ljugm"]
+[ext_resource type="PackedScene" uid="uid://ckwj1eq5vetf7" path="res://Scenes/DungeonTiles/corner.tscn" id="4_kjb4o"]
+[ext_resource type="PackedScene" uid="uid://d3x4f7jh7b5wy" path="res://Scenes/DungeonTiles/tsplit.tscn" id="5_h0rdd"]
+[ext_resource type="PackedScene" uid="uid://bd5q0aene0bec" path="res://Scenes/DungeonTiles/crossing.tscn" id="6_inbcc"]
+[ext_resource type="PackedScene" uid="uid://psykiuvdwl0x" path="res://Scenes/DungeonTiles/doorwall.tscn" id="7_k3tg2"]
+[ext_resource type="PackedScene" uid="uid://3ael56dt0wnb" path="res://Scenes/DungeonTiles/block.tscn" id="8_jucib"]
+[ext_resource type="PackedScene" uid="uid://c3tabj83cdmky" path="res://Scenes/enemy.tscn" id="9_1ny3j"]
+[ext_resource type="ArrayMesh" uid="uid://r6shvu72t040" path="res://Models/Dungeon/Meshes/dungeon_floor_tile_small.res" id="10_umowm"]
+
+[sub_resource type="MultiMesh" id="MultiMesh_ljugm"]
+transform_format = 1
+mesh = ExtResource("10_umowm")
+
+[node name="Dungeon" type="Node3D" groups=["navigation_mesh_source_group"]]
+script = ExtResource("1_frb76")
+floor_scene = ExtResource("2_umowm")
+wall_scene = ExtResource("3_ljugm")
+corner_scene = ExtResource("4_kjb4o")
+tsplit_scene = ExtResource("5_h0rdd")
+crossing_scene = ExtResource("6_inbcc")
+doorwal_scene = ExtResource("7_k3tg2")
+block = ExtResource("8_jucib")
+enemy = ExtResource("9_1ny3j")
+enemy_count = 40
+
+[node name="Floors" type="MultiMeshInstance3D" parent="."]
+multimesh = SubResource("MultiMesh_ljugm")

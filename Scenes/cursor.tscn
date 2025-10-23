@@ -1,0 +1,12 @@
+[gd_scene load_steps=5 format=3 uid="uid://cbv6hg0d15fej"]
+
+[ext_resource type="Script" uid="uid://4kei5lq7cup5" path="res://Code/cursor.gd" id="1_8pp82"]
+[ext_resource type="Texture2D" uid="uid://dy8lghgaybu1h" path="res://UI/Cursors/pointer_c.png" id="2_hxgmc"]
+[ext_resource type="Texture2D" uid="uid://by8u2ceycii6d" path="res://UI/Cursors/hand_point.png" id="3_gjojv"]
+[ext_resource type="Texture2D" uid="uid://du2ogqmks0bis" path="res://UI/Cursors/tool_sword_a.png" id="4_gjojv"]
+
+[node name="Cursor" type="Node3D"]
+script = ExtResource("1_8pp82")
+normal = ExtResource("2_hxgmc")
+interact = ExtResource("3_gjojv")
+combat = ExtResource("4_gjojv")

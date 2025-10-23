@@ -1,0 +1,2673 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://o45f67ccmtce"
+path="res://.godot/imported/dungeon.glb-07b60bcf1ef1fcede026e0ef378c57c7.scn"
+
+[deps]
+
+source_file="res://Models/Dungeon/dungeon.glb"
+dest_files=["res://.godot/imported/dungeon.glb-07b60bcf1ef1fcede026e0ef378c57c7.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"meshes": {
+"dungeon_banner_blue": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_blue.res",
+"save_to_file/path": "uid://dlr0b2navte06"
+},
+"dungeon_banner_brown": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_brown.res",
+"save_to_file/path": "uid://vd6g2gi314oa"
+},
+"dungeon_banner_green": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_green.res",
+"save_to_file/path": "uid://bsd8fnvumdemi"
+},
+"dungeon_banner_patternA_blue": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_patternA_blue.res",
+"save_to_file/path": "uid://cdp6url2u1tkg"
+},
+"dungeon_banner_patternA_brown": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_patternA_brown.res",
+"save_to_file/path": "uid://b1wk67ggxbes1"
+},
+"dungeon_banner_patternA_green": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_patternA_green.res",
+"save_to_file/path": "uid://bay4tll16wkwv"
+},
+"dungeon_banner_patternA_red": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_patternA_red.res",
+"save_to_file/path": "uid://b7pcpu701fsic"
+},
+"dungeon_banner_patternA_white": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_patternA_white.res",
+"save_to_file/path": "uid://cfpym67ao6u7"
+},
+"dungeon_banner_patternA_yellow": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_patternA_yellow.res",
+"save_to_file/path": "uid://cujg5msj6qi7k"
+},
+"dungeon_banner_patternB_blue": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_patternB_blue.res",
+"save_to_file/path": "uid://dr2ecib1471uh"
+},
+"dungeon_banner_patternB_brown": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_patternB_brown.res",
+"save_to_file/path": "uid://boa8138y1b7o1"
+},
+"dungeon_banner_patternB_green": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_patternB_green.res",
+"save_to_file/path": "uid://ccc1j7xk67nk0"
+},
+"dungeon_banner_patternB_red": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_patternB_red.res",
+"save_to_file/path": "uid://jomgnuq8mauk"
+},
+"dungeon_banner_patternB_white": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_patternB_white.res",
+"save_to_file/path": "uid://detevj8pkuqa5"
+},
+"dungeon_banner_patternB_yellow": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_patternB_yellow.res",
+"save_to_file/path": "uid://cxjuda2fkxgul"
+},
+"dungeon_banner_patternC_blue": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_patternC_blue.res",
+"save_to_file/path": "uid://b8asncg6fjyxw"
+},
+"dungeon_banner_patternC_brown": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_patternC_brown.res",
+"save_to_file/path": "uid://c64uh6fonsi6c"
+},
+"dungeon_banner_patternC_green": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_patternC_green.res",
+"save_to_file/path": "uid://dn0x6gj16khi8"
+},
+"dungeon_banner_patternC_red": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_patternC_red.res",
+"save_to_file/path": "uid://b04splhy1o2vr"
+},
+"dungeon_banner_patternC_white": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_patternC_white.res",
+"save_to_file/path": "uid://cjjksgo5c33hk"
+},
+"dungeon_banner_patternC_yellow": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_patternC_yellow.res",
+"save_to_file/path": "uid://c5vvuhdiepli1"
+},
+"dungeon_banner_red": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_red.res",
+"save_to_file/path": "uid://df478omi0pk7m"
+},
+"dungeon_banner_shield_blue": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_shield_blue.res",
+"save_to_file/path": "uid://dkaudo1ns3f0s"
+},
+"dungeon_banner_shield_brown": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_shield_brown.res",
+"save_to_file/path": "uid://debl3se31iyv8"
+},
+"dungeon_banner_shield_green": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_shield_green.res",
+"save_to_file/path": "uid://dx5xm1hgtprgq"
+},
+"dungeon_banner_shield_red": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_shield_red.res",
+"save_to_file/path": "uid://b0bwnirrv007b"
+},
+"dungeon_banner_shield_white": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_shield_white.res",
+"save_to_file/path": "uid://d1qy7gcn5xb47"
+},
+"dungeon_banner_shield_yellow": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_shield_yellow.res",
+"save_to_file/path": "uid://dsy61wyi6nphm"
+},
+"dungeon_banner_thin_blue": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_thin_blue.res",
+"save_to_file/path": "uid://cnncptirhmlwo"
+},
+"dungeon_banner_thin_brown": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_thin_brown.res",
+"save_to_file/path": "uid://b8n0s3mjis2g8"
+},
+"dungeon_banner_thin_green": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_thin_green.res",
+"save_to_file/path": "uid://cresqclfyh34w"
+},
+"dungeon_banner_thin_red": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_thin_red.res",
+"save_to_file/path": "uid://c4dactt772yru"
+},
+"dungeon_banner_thin_white": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_thin_white.res",
+"save_to_file/path": "uid://dcuihhw4vfv0x"
+},
+"dungeon_banner_thin_yellow": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_thin_yellow.res",
+"save_to_file/path": "uid://chpsocq6f55xw"
+},
+"dungeon_banner_triple_blue": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_triple_blue.res",
+"save_to_file/path": "uid://bml052tpfwttd"
+},
+"dungeon_banner_triple_brown": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_triple_brown.res",
+"save_to_file/path": "uid://li4585nxetgu"
+},
+"dungeon_banner_triple_green": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_triple_green.res",
+"save_to_file/path": "uid://b1evbyatyillw"
+},
+"dungeon_banner_triple_red": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_triple_red.res",
+"save_to_file/path": "uid://daholdyyehwy7"
+},
+"dungeon_banner_triple_white": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_triple_white.res",
+"save_to_file/path": "uid://codrpt7jkuptc"
+},
+"dungeon_banner_triple_yellow": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_triple_yellow.res",
+"save_to_file/path": "uid://bi0000d78xslf"
+},
+"dungeon_banner_white": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_white.res",
+"save_to_file/path": "uid://cts5r2taihlq5"
+},
+"dungeon_banner_yellow": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_banner_yellow.res",
+"save_to_file/path": "uid://chcg30oe2xqt8"
+},
+"dungeon_bar_innercorner": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bar_innercorner.res",
+"save_to_file/path": "uid://dwgvh6gcefudi"
+},
+"dungeon_bar_outercorner": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bar_outercorner.res",
+"save_to_file/path": "uid://dglrjedcrrr5b"
+},
+"dungeon_bar_straight_A": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bar_straight_A.res",
+"save_to_file/path": "uid://c67kemxpf5fvo"
+},
+"dungeon_bar_straight_A_short": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bar_straight_A_short.res",
+"save_to_file/path": "uid://cv17gjge7lhnj"
+},
+"dungeon_bar_straight_B": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bar_straight_B.res",
+"save_to_file/path": "uid://c6ioim5al32bs"
+},
+"dungeon_bar_straight_B_short": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bar_straight_B_short.res",
+"save_to_file/path": "uid://7t26g8jk57co"
+},
+"dungeon_bar_straight_C": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bar_straight_C.res",
+"save_to_file/path": "uid://c7jaqj61hiyn8"
+},
+"dungeon_bar_straight_C_short": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bar_straight_C_short.res",
+"save_to_file/path": "uid://dxe76qesjdyij"
+},
+"dungeon_barrel_large": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_barrel_large.res",
+"save_to_file/path": "uid://80yag1kvdiur"
+},
+"dungeon_barrel_large_decorated": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_barrel_large_decorated.res",
+"save_to_file/path": "uid://0fgtasigi006"
+},
+"dungeon_barrel_small": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_barrel_small.res",
+"save_to_file/path": "uid://dap4ve1p1g1px"
+},
+"dungeon_barrel_small_stack": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_barrel_small_stack.res",
+"save_to_file/path": "uid://cvig0lwfpdas2"
+},
+"dungeon_barrier": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_barrier.res",
+"save_to_file/path": "uid://od855ct5ede4"
+},
+"dungeon_barrier_colum_half": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_barrier_colum_half.res",
+"save_to_file/path": "uid://ci2l7jc0cmljx"
+},
+"dungeon_barrier_column": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_barrier_column.res",
+"save_to_file/path": "uid://cv3nujalga3m4"
+},
+"dungeon_barrier_corner": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_barrier_corner.res",
+"save_to_file/path": "uid://s0q7me54vvmc"
+},
+"dungeon_barrier_half": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_barrier_half.res",
+"save_to_file/path": "uid://1wti0dipccsv"
+},
+"dungeon_bartop_A_large": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bartop_A_large.res",
+"save_to_file/path": "uid://c68rmauh5aqc2"
+},
+"dungeon_bartop_A_medium": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bartop_A_medium.res",
+"save_to_file/path": "uid://bn6llhlt47q5u"
+},
+"dungeon_bartop_A_small": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bartop_A_small.res",
+"save_to_file/path": "uid://dupeqvah6gv0w"
+},
+"dungeon_bartop_B_large": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bartop_B_large.res",
+"save_to_file/path": "uid://dp5tbkvf31pky"
+},
+"dungeon_bartop_B_medium": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bartop_B_medium.res",
+"save_to_file/path": "uid://c8yek7o5awjw"
+},
+"dungeon_bartop_B_small": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bartop_B_small.res",
+"save_to_file/path": "uid://dvmcsn0kp6mg6"
+},
+"dungeon_bed_A_double": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bed_A_double.res",
+"save_to_file/path": "uid://ddofixl863ool"
+},
+"dungeon_bed_A_single": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bed_A_single.res",
+"save_to_file/path": "uid://cmi0m2pmsq6iq"
+},
+"dungeon_bed_A_stacked": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bed_A_stacked.res",
+"save_to_file/path": "uid://dbc4v2w7x5ne2"
+},
+"dungeon_bed_A_stacked_ladder": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bed_A_stacked_ladder.res",
+"save_to_file/path": "uid://vjvico4ydv4y"
+},
+"dungeon_bed_B_double": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bed_B_double.res",
+"save_to_file/path": "uid://02814ihomabs"
+},
+"dungeon_bed_B_single": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bed_B_single.res",
+"save_to_file/path": "uid://bvftii668mf4r"
+},
+"dungeon_bed_decorated": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bed_decorated.res",
+"save_to_file/path": "uid://bp864cw6rql2h"
+},
+"dungeon_bed_floor": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bed_floor.res",
+"save_to_file/path": "uid://bnwjglx0obspq"
+},
+"dungeon_bed_frame": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bed_frame.res",
+"save_to_file/path": "uid://cndpo3elbv2cd"
+},
+"dungeon_bench": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bench.res",
+"save_to_file/path": "uid://12av7gwgyfj8"
+},
+"dungeon_book_brown": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_book_brown.res",
+"save_to_file/path": "uid://begqmpnxjoy2j"
+},
+"dungeon_book_grey": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_book_grey.res",
+"save_to_file/path": "uid://bl1gug6nnyaax"
+},
+"dungeon_book_tan": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_book_tan.res",
+"save_to_file/path": "uid://blni78u3tuhs6"
+},
+"dungeon_bookcase_double": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bookcase_double.res",
+"save_to_file/path": "uid://bqb7juxawacj0"
+},
+"dungeon_bookcase_double_decoratedA": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bookcase_double_decoratedA.res",
+"save_to_file/path": "uid://d1qldgmuhm2lw"
+},
+"dungeon_bookcase_double_decoratedB": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bookcase_double_decoratedB.res",
+"save_to_file/path": "uid://b4dog0gjmh2v3"
+},
+"dungeon_bookcase_single": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bookcase_single.res",
+"save_to_file/path": "uid://ccoiwhbslum88"
+},
+"dungeon_bookcase_single_decoratedA": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bookcase_single_decoratedA.res",
+"save_to_file/path": "uid://caetf33ihs4ed"
+},
+"dungeon_bookcase_single_decoratedB": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bookcase_single_decoratedB.res",
+"save_to_file/path": "uid://8ye720ibqurv"
+},
+"dungeon_bottle_A_brown": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bottle_A_brown.res",
+"save_to_file/path": "uid://btciqif60w37l"
+},
+"dungeon_bottle_A_green": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bottle_A_green.res",
+"save_to_file/path": "uid://c2o3yx472yep5"
+},
+"dungeon_bottle_A_labeled_brown": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bottle_A_labeled_brown.res",
+"save_to_file/path": "uid://b2fvqo78bnaj3"
+},
+"dungeon_bottle_A_labeled_green": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bottle_A_labeled_green.res",
+"save_to_file/path": "uid://cohqfcs7cu3gx"
+},
+"dungeon_bottle_B_brown": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bottle_B_brown.res",
+"save_to_file/path": "uid://dbfccgthsas6b"
+},
+"dungeon_bottle_B_green": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bottle_B_green.res",
+"save_to_file/path": "uid://dqdg88g1rfsc0"
+},
+"dungeon_bottle_C_brown": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bottle_C_brown.res",
+"save_to_file/path": "uid://se4nscr7hs2y"
+},
+"dungeon_bottle_C_green": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bottle_C_green.res",
+"save_to_file/path": "uid://dxif22bpli5s"
+},
+"dungeon_box_large": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_box_large.res",
+"save_to_file/path": "uid://oghrsu7wireo"
+},
+"dungeon_box_small": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_box_small.res",
+"save_to_file/path": "uid://dw13lx8ab6trd"
+},
+"dungeon_box_small_decorated": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_box_small_decorated.res",
+"save_to_file/path": "uid://wdwm4ktsh2gm"
+},
+"dungeon_box_stacked": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_box_stacked.res",
+"save_to_file/path": "uid://chvsfrfoay0ru"
+},
+"dungeon_bucket": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bucket.res",
+"save_to_file/path": "uid://cp06b5tqalw27"
+},
+"dungeon_bucket_pickaxes": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_bucket_pickaxes.res",
+"save_to_file/path": "uid://d2xs471ys5ipu"
+},
+"dungeon_candle": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_candle.res",
+"save_to_file/path": "uid://bffx81n51mfeb"
+},
+"dungeon_candle_lit": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_candle_lit.res",
+"save_to_file/path": "uid://edfby8brgc8r"
+},
+"dungeon_candle_melted": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_candle_melted.res",
+"save_to_file/path": "uid://cxwjha3r4ut5d"
+},
+"dungeon_candle_thin": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_candle_thin.res",
+"save_to_file/path": "uid://qjr3tqd8kylj"
+},
+"dungeon_candle_thin_lit": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_candle_thin_lit.res",
+"save_to_file/path": "uid://d0ospmt1b2dad"
+},
+"dungeon_candle_triple": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_candle_triple.res",
+"save_to_file/path": "uid://bvc6kiosjn0qo"
+},
+"dungeon_ceiling_tile": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_ceiling_tile.res",
+"save_to_file/path": "uid://bx1jt3b1qiowg"
+},
+"dungeon_chair": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_chair.res",
+"save_to_file/path": "uid://bgnxs02e7hmma"
+},
+"dungeon_chest": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_chest.res",
+"save_to_file/path": "uid://hxobreop6mky"
+},
+"dungeon_chest_gold": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_chest_gold.res",
+"save_to_file/path": "uid://yk1p76b5rhxi"
+},
+"dungeon_chest_gold_lid": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_chest_gold_lid.res",
+"save_to_file/path": "uid://0sry2f75famb"
+},
+"dungeon_chest_large": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_chest_large.res",
+"save_to_file/path": "uid://cdcbxc6638cpf"
+},
+"dungeon_chest_large_gold": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_chest_large_gold.res",
+"save_to_file/path": "uid://cpmtl76iidimb"
+},
+"dungeon_chest_large_gold_lid": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_chest_large_gold_lid.res",
+"save_to_file/path": "uid://djbhb6dgt7iel"
+},
+"dungeon_chest_large_lid": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_chest_large_lid.res",
+"save_to_file/path": "uid://dgmup0c4rf1py"
+},
+"dungeon_chest_lid": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_chest_lid.res",
+"save_to_file/path": "uid://77dnrho5hexs"
+},
+"dungeon_chest_mimic": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_chest_mimic.res",
+"save_to_file/path": "uid://cd4ghmx0tyvae"
+},
+"dungeon_chest_mimic_lid": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_chest_mimic_lid.res",
+"save_to_file/path": "uid://banp1acq6e4bd"
+},
+"dungeon_coin": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_coin.res",
+"save_to_file/path": "uid://c14tvto7xs1m5"
+},
+"dungeon_coin_stack_large": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_coin_stack_large.res",
+"save_to_file/path": "uid://buk6xq0gd4x23"
+},
+"dungeon_coin_stack_medium": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_coin_stack_medium.res",
+"save_to_file/path": "uid://edqt1ygp6y77"
+},
+"dungeon_coin_stack_small": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_coin_stack_small.res",
+"save_to_file/path": "uid://dgmhbpm753idy"
+},
+"dungeon_column": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_column.res",
+"save_to_file/path": "uid://cd0qdxbhktklw"
+},
+"dungeon_crate_large": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_crate_large.res",
+"save_to_file/path": "uid://xxyga28sew58"
+},
+"dungeon_crate_large_decorated": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_crate_large_decorated.res",
+"save_to_file/path": "uid://cgpkt04cjjcpa"
+},
+"dungeon_crate_small": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_crate_small.res",
+"save_to_file/path": "uid://4n1k5d0a6rim"
+},
+"dungeon_crates_stacked": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_crates_stacked.res",
+"save_to_file/path": "uid://dqtuhjdf01jaf"
+},
+"dungeon_floor_dirt_large": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_dirt_large.res",
+"save_to_file/path": "uid://bmu5io0gaxt1k"
+},
+"dungeon_floor_dirt_large_rocky": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_dirt_large_rocky.res",
+"save_to_file/path": "uid://dy5toa2jlr5qk"
+},
+"dungeon_floor_dirt_small_A": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_dirt_small_A.res",
+"save_to_file/path": "uid://dlvynasmps86a"
+},
+"dungeon_floor_dirt_small_B": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_dirt_small_B.res",
+"save_to_file/path": "uid://bybjt06dsavjp"
+},
+"dungeon_floor_dirt_small_C": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_dirt_small_C.res",
+"save_to_file/path": "uid://db37t8rufv411"
+},
+"dungeon_floor_dirt_small_D": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_dirt_small_D.res",
+"save_to_file/path": "uid://dbb47ijhyexn5"
+},
+"dungeon_floor_dirt_small_corner": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_dirt_small_corner.res",
+"save_to_file/path": "uid://cirg64kxi6tb3"
+},
+"dungeon_floor_dirt_small_weeds": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_dirt_small_weeds.res",
+"save_to_file/path": "uid://bywji8lscgav4"
+},
+"dungeon_floor_foundation_allsides": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_foundation_allsides.res",
+"save_to_file/path": "uid://mec5gh6rolw0"
+},
+"dungeon_floor_foundation_corner": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_foundation_corner.res",
+"save_to_file/path": "uid://drvpbcy1ht1co"
+},
+"dungeon_floor_foundation_diagonal_corner": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_foundation_diagonal_corner.res",
+"save_to_file/path": "uid://bh2avwnbhc0jo"
+},
+"dungeon_floor_foundation_front": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_foundation_front.res",
+"save_to_file/path": "uid://26wo8sqefp8b"
+},
+"dungeon_floor_foundation_front_and_back": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_foundation_front_and_back.res",
+"save_to_file/path": "uid://16j0qb5n148e"
+},
+"dungeon_floor_foundation_front_and_sides": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_foundation_front_and_sides.res",
+"save_to_file/path": "uid://dpe7iiw2lyyp5"
+},
+"dungeon_floor_tile_big_grate": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_tile_big_grate.res",
+"save_to_file/path": "uid://b1o46g13jcv8i"
+},
+"dungeon_floor_tile_big_grate_open": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_tile_big_grate_open.res",
+"save_to_file/path": "uid://dllnuqp3th2v8"
+},
+"dungeon_floor_tile_big_spikes": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_tile_big_spikes.res",
+"save_to_file/path": "uid://dmdu5i0ahrdm0"
+},
+"dungeon_floor_tile_extralarge_grates": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_tile_extralarge_grates.res",
+"save_to_file/path": "uid://wrdcnv7e0nyo"
+},
+"dungeon_floor_tile_extralarge_grates_open": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_tile_extralarge_grates_open.res",
+"save_to_file/path": "uid://b0u08ngxs2uh0"
+},
+"dungeon_floor_tile_grate": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_tile_grate.res",
+"save_to_file/path": "uid://cmilrn3gbg4pu"
+},
+"dungeon_floor_tile_grate_open": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_tile_grate_open.res",
+"save_to_file/path": "uid://cxpotyajwndll"
+},
+"dungeon_floor_tile_large": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_tile_large.res",
+"save_to_file/path": "uid://dfiaqchpuug2l"
+},
+"dungeon_floor_tile_large_rocks": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_tile_large_rocks.res",
+"save_to_file/path": "uid://csa2w81bh7tap"
+},
+"dungeon_floor_tile_small": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_tile_small.res",
+"save_to_file/path": "uid://r6shvu72t040"
+},
+"dungeon_floor_tile_small_broken_A": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_tile_small_broken_A.res",
+"save_to_file/path": "uid://dvku27vl2i70l"
+},
+"dungeon_floor_tile_small_broken_B": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_tile_small_broken_B.res",
+"save_to_file/path": "uid://dewlvgyk2obns"
+},
+"dungeon_floor_tile_small_corner": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_tile_small_corner.res",
+"save_to_file/path": "uid://flvwc5ph04mh"
+},
+"dungeon_floor_tile_small_decorated": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_tile_small_decorated.res",
+"save_to_file/path": "uid://cxfs3ch8p5vyy"
+},
+"dungeon_floor_tile_small_weeds_A": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_tile_small_weeds_A.res",
+"save_to_file/path": "uid://bx7ya8ycvc0o3"
+},
+"dungeon_floor_tile_small_weeds_B": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_tile_small_weeds_B.res",
+"save_to_file/path": "uid://dlpvjyo6qd5fs"
+},
+"dungeon_floor_wood_large": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_wood_large.res",
+"save_to_file/path": "uid://dooxxjvnbbfkn"
+},
+"dungeon_floor_wood_large_dark": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_wood_large_dark.res",
+"save_to_file/path": "uid://wst5eilfv6hy"
+},
+"dungeon_floor_wood_small": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_wood_small.res",
+"save_to_file/path": "uid://bpi70csfevjby"
+},
+"dungeon_floor_wood_small_dark": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_floor_wood_small_dark.res",
+"save_to_file/path": "uid://b8ydj77o8g2uw"
+},
+"dungeon_keg": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_keg.res",
+"save_to_file/path": "uid://dplfnh1sihoch"
+},
+"dungeon_keg_decorated": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_keg_decorated.res",
+"save_to_file/path": "uid://fkw1l1hxmknq"
+},
+"dungeon_key": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_key.res",
+"save_to_file/path": "uid://couaavq3l2xia"
+},
+"dungeon_key_gold": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_key_gold.res",
+"save_to_file/path": "uid://bc7fg4g4ifp2y"
+},
+"dungeon_keyring": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_keyring.res",
+"save_to_file/path": "uid://yyjpxx03wsoj"
+},
+"dungeon_keyring_hanging": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_keyring_hanging.res",
+"save_to_file/path": "uid://b1ksoac7vbbyv"
+},
+"dungeon_pickaxe": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_pickaxe.res",
+"save_to_file/path": "uid://d4cyyhukjr4kl"
+},
+"dungeon_pickaxe_gold": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_pickaxe_gold.res",
+"save_to_file/path": "uid://dtnf3nefiq8i4"
+},
+"dungeon_pillar": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_pillar.res",
+"save_to_file/path": "uid://c0kt26qp37jtt"
+},
+"dungeon_pillar_decorated": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_pillar_decorated.res",
+"save_to_file/path": "uid://csmldh4enmjl2"
+},
+"dungeon_plate": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_plate.res",
+"save_to_file/path": "uid://clj0vc7g63anm"
+},
+"dungeon_plate_food_A": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_plate_food_A.res",
+"save_to_file/path": "uid://csmxk02tg8g2h"
+},
+"dungeon_plate_food_B": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_plate_food_B.res",
+"save_to_file/path": "uid://dtfj2hvgiywy5"
+},
+"dungeon_plate_small": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_plate_small.res",
+"save_to_file/path": "uid://1lafrf4twqb"
+},
+"dungeon_plate_stack": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_plate_stack.res",
+"save_to_file/path": "uid://c1642sd1di7t5"
+},
+"dungeon_post": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_post.res",
+"save_to_file/path": "uid://bbo0qirg5b2j8"
+},
+"dungeon_rocks": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_rocks.res",
+"save_to_file/path": "uid://bek3ayh5xxi8g"
+},
+"dungeon_rocks_decorated": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_rocks_decorated.res",
+"save_to_file/path": "uid://baiujjep6qlo4"
+},
+"dungeon_rocks_gold": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_rocks_gold.res",
+"save_to_file/path": "uid://b2vq2ppxyrv4k"
+},
+"dungeon_rocks_small": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_rocks_small.res",
+"save_to_file/path": "uid://226k7upvk53s"
+},
+"dungeon_rubble_half": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_rubble_half.res",
+"save_to_file/path": "uid://bwqycgxv77cb0"
+},
+"dungeon_rubble_large": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_rubble_large.res",
+"save_to_file/path": "uid://4btebygac7el"
+},
+"dungeon_scaffold_beam_corner": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_scaffold_beam_corner.res",
+"save_to_file/path": "uid://cjq5w6cnb302i"
+},
+"dungeon_scaffold_beam_wall": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_scaffold_beam_wall.res",
+"save_to_file/path": "uid://cquj5c3vrgc16"
+},
+"dungeon_scaffold_beams_connected": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_scaffold_beams_connected.res",
+"save_to_file/path": "uid://nvq738fnjywx"
+},
+"dungeon_scaffold_frame_large": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_scaffold_frame_large.res",
+"save_to_file/path": "uid://c8441d1nxpmij"
+},
+"dungeon_scaffold_frame_small": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_scaffold_frame_small.res",
+"save_to_file/path": "uid://bg2gj0nfyrjng"
+},
+"dungeon_scaffold_pillar_corner": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_scaffold_pillar_corner.res",
+"save_to_file/path": "uid://dhe8dc3132lg3"
+},
+"dungeon_scaffold_pillar_wall": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_scaffold_pillar_wall.res",
+"save_to_file/path": "uid://dsnq1t0wdjof5"
+},
+"dungeon_scaffold_pillar_wall_cross": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_scaffold_pillar_wall_cross.res",
+"save_to_file/path": "uid://by7ufvcs05afi"
+},
+"dungeon_scaffold_pillar_wall_cross_top": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_scaffold_pillar_wall_cross_top.res",
+"save_to_file/path": "uid://bwhajbdw34hdp"
+},
+"dungeon_scaffold_pillar_wall_torch": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_scaffold_pillar_wall_torch.res",
+"save_to_file/path": "uid://ctnvfhvd86jsg"
+},
+"dungeon_scaffold_pillars_connected": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_scaffold_pillars_connected.res",
+"save_to_file/path": "uid://dneqmoti5n2v1"
+},
+"dungeon_scaffold_pillars_connected_torch": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_scaffold_pillars_connected_torch.res",
+"save_to_file/path": "uid://v7nkqrdfl1gp"
+},
+"dungeon_shelf_large": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_shelf_large.res",
+"save_to_file/path": "uid://jwsch1v8bdp6"
+},
+"dungeon_shelf_small": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_shelf_small.res",
+"save_to_file/path": "uid://dxh3d5e3yfag4"
+},
+"dungeon_shelf_small_books": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_shelf_small_books.res",
+"save_to_file/path": "uid://dwv4wrsugytpa"
+},
+"dungeon_shelf_small_candles": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_shelf_small_candles.res",
+"save_to_file/path": "uid://dbi0k4bqmeqgr"
+},
+"dungeon_shelves": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_shelves.res",
+"save_to_file/path": "uid://cv8l5bog0ylan"
+},
+"dungeon_shelves_decorated": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_shelves_decorated.res",
+"save_to_file/path": "uid://c77jdvk3shtna"
+},
+"dungeon_spikes": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_spikes.res",
+"save_to_file/path": "uid://u7887gagstxi"
+},
+"dungeon_stairs": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_stairs.res",
+"save_to_file/path": "uid://dcg23cealnt8h"
+},
+"dungeon_stairs_long": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_stairs_long.res",
+"save_to_file/path": "uid://b5ysn5uw36umq"
+},
+"dungeon_stairs_long_modular_center": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_stairs_long_modular_center.res",
+"save_to_file/path": "uid://bdcv5ijgohjf"
+},
+"dungeon_stairs_long_modular_left": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_stairs_long_modular_left.res",
+"save_to_file/path": "uid://cebickvrw1tkh"
+},
+"dungeon_stairs_long_modular_right": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_stairs_long_modular_right.res",
+"save_to_file/path": "uid://b3nxnww4io8gj"
+},
+"dungeon_stairs_modular_center": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_stairs_modular_center.res",
+"save_to_file/path": "uid://bea6y8x1shmg0"
+},
+"dungeon_stairs_modular_left": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_stairs_modular_left.res",
+"save_to_file/path": "uid://bqmel55jt6jny"
+},
+"dungeon_stairs_modular_right": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_stairs_modular_right.res",
+"save_to_file/path": "uid://bwuk3kqftoeu"
+},
+"dungeon_stairs_narrow": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_stairs_narrow.res",
+"save_to_file/path": "uid://bsegd4g52e2tc"
+},
+"dungeon_stairs_wall_left": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_stairs_wall_left.res",
+"save_to_file/path": "uid://dteju4j8vs0f7"
+},
+"dungeon_stairs_wall_right": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_stairs_wall_right.res",
+"save_to_file/path": "uid://ig13us30ge26"
+},
+"dungeon_stairs_walled": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_stairs_walled.res",
+"save_to_file/path": "uid://cjjprbuvnscjv"
+},
+"dungeon_stairs_wide": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_stairs_wide.res",
+"save_to_file/path": "uid://dic827s5215t3"
+},
+"dungeon_stairs_wood": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_stairs_wood.res",
+"save_to_file/path": "uid://wqrjdq0w3ckb"
+},
+"dungeon_stairs_wood_decorated": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_stairs_wood_decorated.res",
+"save_to_file/path": "uid://b2t48idp1mosd"
+},
+"dungeon_stool": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_stool.res",
+"save_to_file/path": "uid://darqydema2sy2"
+},
+"dungeon_stool_round": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_stool_round.res",
+"save_to_file/path": "uid://dsniq0xpv5axc"
+},
+"dungeon_sword_shield": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_sword_shield.res",
+"save_to_file/path": "uid://cu4x2rb5nwcw2"
+},
+"dungeon_sword_shield_broken": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_sword_shield_broken.res",
+"save_to_file/path": "uid://c2sccit2qc5aa"
+},
+"dungeon_sword_shield_gold": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_sword_shield_gold.res",
+"save_to_file/path": "uid://iqt6ngdrkufg"
+},
+"dungeon_table_long": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_table_long.res",
+"save_to_file/path": "uid://bsg4s23id2dly"
+},
+"dungeon_table_long_broken": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_table_long_broken.res",
+"save_to_file/path": "uid://bxaq3hmcb1rco"
+},
+"dungeon_table_long_decorated_A": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_table_long_decorated_A.res",
+"save_to_file/path": "uid://dfmlnrek7482w"
+},
+"dungeon_table_long_decorated_B": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_table_long_decorated_B.res",
+"save_to_file/path": "uid://bje48pnea73i6"
+},
+"dungeon_table_long_decorated_C": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_table_long_decorated_C.res",
+"save_to_file/path": "uid://dl68r32g180uv"
+},
+"dungeon_table_long_tablecloth": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_table_long_tablecloth.res",
+"save_to_file/path": "uid://4axuwp7471p0"
+},
+"dungeon_table_long_tablecloth_decorated_A": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_table_long_tablecloth_decorated_A.res",
+"save_to_file/path": "uid://bmjsyl5wjye0r"
+},
+"dungeon_table_medium": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_table_medium.res",
+"save_to_file/path": "uid://dvs7a5q45lqvh"
+},
+"dungeon_table_medium_broken": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_table_medium_broken.res",
+"save_to_file/path": "uid://cfi5gyb1cu2rg"
+},
+"dungeon_table_medium_decorated_A": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_table_medium_decorated_A.res",
+"save_to_file/path": "uid://dg5hq8m48dtyf"
+},
+"dungeon_table_medium_decorated_B": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_table_medium_decorated_B.res",
+"save_to_file/path": "uid://cbno3ltqpyqoo"
+},
+"dungeon_table_medium_tablecloth": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_table_medium_tablecloth.res",
+"save_to_file/path": "uid://bigj082dflxta"
+},
+"dungeon_table_medium_tablecloth_decorated_B": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_table_medium_tablecloth_decorated_B.res",
+"save_to_file/path": "uid://dsp32nxfj66xq"
+},
+"dungeon_table_round_large": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_table_round_large.res",
+"save_to_file/path": "uid://b34cqqfmk180h"
+},
+"dungeon_table_round_medium": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_table_round_medium.res",
+"save_to_file/path": "uid://j1a3ugoglh2n"
+},
+"dungeon_table_round_small": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_table_round_small.res",
+"save_to_file/path": "uid://b1nt4r6lh5d5"
+},
+"dungeon_table_small": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_table_small.res",
+"save_to_file/path": "uid://bnsf5tyjc55mw"
+},
+"dungeon_table_small_decorated_A": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_table_small_decorated_A.res",
+"save_to_file/path": "uid://vbk31ioyi6xc"
+},
+"dungeon_table_small_decorated_B": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_table_small_decorated_B.res",
+"save_to_file/path": "uid://vm76og3w33kq"
+},
+"dungeon_table_small_decorated_C": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_table_small_decorated_C.res",
+"save_to_file/path": "uid://dxpad5bqct2oa"
+},
+"dungeon_torch": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_torch.res",
+"save_to_file/path": "uid://dxep1k11ahric"
+},
+"dungeon_torch_lit": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_torch_lit.res",
+"save_to_file/path": "uid://cd8kd7lvdfql1"
+},
+"dungeon_torch_mounted": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_torch_mounted.res",
+"save_to_file/path": "uid://dw080w5e704tk"
+},
+"dungeon_trunk_large_A": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_trunk_large_A.res",
+"save_to_file/path": "uid://cx2elsa4v1cea"
+},
+"dungeon_trunk_large_B": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_trunk_large_B.res",
+"save_to_file/path": "uid://cx5x25q31afmv"
+},
+"dungeon_trunk_large_C": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_trunk_large_C.res",
+"save_to_file/path": "uid://csidlvhh6a4sp"
+},
+"dungeon_trunk_medium_A": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_trunk_medium_A.res",
+"save_to_file/path": "uid://bsmh1ddn7vaia"
+},
+"dungeon_trunk_medium_B": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_trunk_medium_B.res",
+"save_to_file/path": "uid://biwephbp4a17j"
+},
+"dungeon_trunk_medium_C": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_trunk_medium_C.res",
+"save_to_file/path": "uid://bv85tjc65n5l6"
+},
+"dungeon_trunk_small_A": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_trunk_small_A.res",
+"save_to_file/path": "uid://m87fxrw1e0lo"
+},
+"dungeon_trunk_small_B": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_trunk_small_B.res",
+"save_to_file/path": "uid://bm38ljcewshp2"
+},
+"dungeon_trunk_small_C": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_trunk_small_C.res",
+"save_to_file/path": "uid://bukq0opweujwb"
+},
+"dungeon_wall": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall.res",
+"save_to_file/path": "uid://cro8sqvevupq"
+},
+"dungeon_wall_Tsplit": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_Tsplit.res",
+"save_to_file/path": "uid://bw4e3agw826vi"
+},
+"dungeon_wall_Tsplit_sloped": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_Tsplit_sloped.res",
+"save_to_file/path": "uid://dle6nvo6hpdr6"
+},
+"dungeon_wall_arched": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_arched.res",
+"save_to_file/path": "uid://cw8tkunnxsjpm"
+},
+"dungeon_wall_archedwindow_gated": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_archedwindow_gated.res",
+"save_to_file/path": "uid://cnpwkrb5m2esb"
+},
+"dungeon_wall_archedwindow_gated_scaffold": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_archedwindow_gated_scaffold.res",
+"save_to_file/path": "uid://cvh5rj62ry7wb"
+},
+"dungeon_wall_archedwindow_open": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_archedwindow_open.res",
+"save_to_file/path": "uid://cx6t7khau2d48"
+},
+"dungeon_wall_broken": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_broken.res",
+"save_to_file/path": "uid://cusp10bsxax4m"
+},
+"dungeon_wall_corner": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_corner.res",
+"save_to_file/path": "uid://t5yuisixhe3l"
+},
+"dungeon_wall_corner_gated": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_corner_gated.res",
+"save_to_file/path": "uid://b8msdrm8uhwy8"
+},
+"dungeon_wall_corner_scaffold": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_corner_scaffold.res",
+"save_to_file/path": "uid://bb5jms016l5af"
+},
+"dungeon_wall_corner_small": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_corner_small.res",
+"save_to_file/path": "uid://d26rhasqhpnit"
+},
+"dungeon_wall_cracked": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_cracked.res",
+"save_to_file/path": "uid://cnq74ss7ju66r"
+},
+"dungeon_wall_crossing": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_crossing.res",
+"save_to_file/path": "uid://dkf2kys7ny1yl"
+},
+"dungeon_wall_doorway": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_doorway.res",
+"save_to_file/path": "uid://by4gbvnyk7cji"
+},
+"dungeon_wall_doorway_Tsplit": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_doorway_Tsplit.res",
+"save_to_file/path": "uid://dq7xbx8egqq07"
+},
+"dungeon_wall_doorway_door": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_doorway_door.res",
+"save_to_file/path": "uid://cyjkxumahr77t"
+},
+"dungeon_wall_doorway_scaffold": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_doorway_scaffold.res",
+"save_to_file/path": "uid://cjb1sk4p5wbtw"
+},
+"dungeon_wall_doorway_scaffold_door": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_doorway_scaffold_door.res",
+"save_to_file/path": "uid://ctk337hldrlbb"
+},
+"dungeon_wall_doorway_sides": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_doorway_sides.res",
+"save_to_file/path": "uid://bm2c81pfu4ct3"
+},
+"dungeon_wall_endcap": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_endcap.res",
+"save_to_file/path": "uid://dkyqo80h5n4af"
+},
+"dungeon_wall_gated": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_gated.res",
+"save_to_file/path": "uid://b1cst4j3pyenw"
+},
+"dungeon_wall_half": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_half.res",
+"save_to_file/path": "uid://rueddxjvcve4"
+},
+"dungeon_wall_half_endcap": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_half_endcap.res",
+"save_to_file/path": "uid://b2jp3cgmth32u"
+},
+"dungeon_wall_half_endcap_sloped": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_half_endcap_sloped.res",
+"save_to_file/path": "uid://d16801lx35nlf"
+},
+"dungeon_wall_inset": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_inset.res",
+"save_to_file/path": "uid://b7vxqpjo6w8i3"
+},
+"dungeon_wall_inset_candles": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_inset_candles.res",
+"save_to_file/path": "uid://bii4bkuqwgx5"
+},
+"dungeon_wall_inset_shelves": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_inset_shelves.res",
+"save_to_file/path": "uid://chkda488uaov8"
+},
+"dungeon_wall_inset_shelves_broken": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_inset_shelves_broken.res",
+"save_to_file/path": "uid://c58bp7lo7tthn"
+},
+"dungeon_wall_inset_shelves_decoratedA": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_inset_shelves_decoratedA.res",
+"save_to_file/path": "uid://csjgjj74nxibk"
+},
+"dungeon_wall_inset_shelves_decoratedB": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_inset_shelves_decoratedB.res",
+"save_to_file/path": "uid://cfdsvsva8jjnm"
+},
+"dungeon_wall_open_scaffold": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_open_scaffold.res",
+"save_to_file/path": "uid://dyrav5lwmkbel"
+},
+"dungeon_wall_pillar": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_pillar.res",
+"save_to_file/path": "uid://s245rcy355bw"
+},
+"dungeon_wall_scaffold": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_scaffold.res",
+"save_to_file/path": "uid://di0bb0kwkrtf7"
+},
+"dungeon_wall_shelves": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_shelves.res",
+"save_to_file/path": "uid://cbareuvwb566x"
+},
+"dungeon_wall_sloped": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_sloped.res",
+"save_to_file/path": "uid://b8uow7ljjgmev"
+},
+"dungeon_wall_window_closed": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_window_closed.res",
+"save_to_file/path": "uid://b8pl2x8nm4wcn"
+},
+"dungeon_wall_window_closed_scaffold": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_window_closed_scaffold.res",
+"save_to_file/path": "uid://bo24ntxg1ctdm"
+},
+"dungeon_wall_window_open": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_window_open.res",
+"save_to_file/path": "uid://bqn5dy82iqn7g"
+},
+"dungeon_wall_window_open_scaffold": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://Models/Dungeon/Meshes/dungeon_wall_window_open_scaffold.res",
+"save_to_file/path": "uid://c75ei7xmpl0bc"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1

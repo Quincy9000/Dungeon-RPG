@@ -1,0 +1,251 @@
+[gd_scene load_steps=19 format=3 uid="uid://gtif6e0l5mvd"]
+
+[ext_resource type="Script" uid="uid://jilicglfvdqo" path="res://Code/actor.gd" id="1_cvnsp"]
+[ext_resource type="PackedScene" uid="uid://dfn2ywyajf2i2" path="res://Scenes/Actors/barbarian.tscn" id="1_v0iea"]
+[ext_resource type="Script" uid="uid://c4wbulol54se1" path="res://Code/player_input.gd" id="2_vgqql"]
+[ext_resource type="Script" uid="uid://cqqobq86gsw7" path="res://Code/player_camera.gd" id="3_6t5aa"]
+[ext_resource type="FontFile" uid="uid://dh4eibh2edyn4" path="res://UI/Fonts/m5x7.ttf" id="4_x3wgy"]
+[ext_resource type="Texture2D" uid="uid://mymauvp2uams" path="res://UI/Textures/Grim_Minifantasy_UI/_Grim_UI.png" id="5_fkybt"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x3wgy"]
+atlas = ExtResource("5_fkybt")
+region = Rect2(804, 784, 40, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3smsa"]
+atlas = ExtResource("5_fkybt")
+region = Rect2(203, 1747, 26, 26)
+
+[sub_resource type="LabelSettings" id="LabelSettings_3smsa"]
+font = ExtResource("4_x3wgy")
+
+[sub_resource type="GDScript" id="GDScript_3smsa"]
+script/source = "extends CanvasLayer
+
+func _ready():
+	hide()
+"
+
+[sub_resource type="LabelSettings" id="LabelSettings_x3wgy"]
+line_spacing = 0.0
+font = ExtResource("4_x3wgy")
+font_color = Color(1, 0, 0, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8erm5"]
+atlas = ExtResource("5_fkybt")
+region = Rect2(80, 496, 48, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f1ek2"]
+atlas = ExtResource("5_fkybt")
+region = Rect2(336, 496, 48, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tx1dd"]
+atlas = ExtResource("5_fkybt")
+region = Rect2(208, 496, 48, 16)
+
+[sub_resource type="GDScript" id="GDScript_x3wgy"]
+script/source = "extends TextureButton
+
+
+func _on_pressed():
+	get_tree().reload_current_scene()
+"
+
+[sub_resource type="LabelSettings" id="LabelSettings_8erm5"]
+font = ExtResource("4_x3wgy")
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_v0iea"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_x3wgy"]
+radius = 0.535
+height = 2.3583984
+
+[node name="Player" type="CharacterBody3D" node_paths=PackedStringArray("agent", "model") groups=["combat", "player"]]
+collision_layer = 3
+collision_mask = 7
+script = ExtResource("1_cvnsp")
+agent = NodePath("NavigationAgent3D")
+model = NodePath("Barbarian")
+
+[node name="PlayerInput" type="Node" parent="." node_paths=PackedStringArray("health_bar")]
+script = ExtResource("2_vgqql")
+health_bar = NodePath("CanvasLayer/Health")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="PlayerInput"]
+
+[node name="Health" type="TextureProgressBar" parent="PlayerInput/CanvasLayer"]
+texture_filter = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = -172.99997
+offset_right = 56.0
+offset_bottom = -133.0
+grow_vertical = 0
+scale = Vector2(5, 5)
+value = 100.0
+fill_mode = 3
+texture_under = SubResource("AtlasTexture_x3wgy")
+texture_progress = SubResource("AtlasTexture_3smsa")
+texture_progress_offset = Vector2(7, 3)
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="PlayerInput/CanvasLayer/Health"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -9.0
+offset_top = -11.333334
+offset_right = 9.0
+offset_bottom = 1.666666
+grow_horizontal = 2
+grow_vertical = 2
+text = "100"
+label_settings = SubResource("LabelSettings_3smsa")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Gameover" type="CanvasLayer" parent="PlayerInput"]
+script = SubResource("GDScript_3smsa")
+
+[node name="Control" type="Control" parent="PlayerInput/Gameover"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Died" type="NinePatchRect" parent="PlayerInput/Gameover/Control"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -54.666748
+offset_top = -76.25
+offset_right = 54.666748
+offset_bottom = -23.75
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(5, 5)
+pivot_offset = Vector2(54.71827, 26.25)
+size_flags_horizontal = 4
+texture = ExtResource("5_fkybt")
+region_rect = Rect2(112, 704, 48, 48)
+patch_margin_left = 7
+patch_margin_top = 6
+patch_margin_right = 7
+patch_margin_bottom = 7
+
+[node name="Label" type="Label" parent="PlayerInput/Gameover/Control/Died"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "YOU PERISHED"
+label_settings = SubResource("LabelSettings_x3wgy")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="PlayerInput/Gameover/Control/Died"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -23.623728
+offset_top = 3.916668
+offset_right = 24.376274
+offset_bottom = 19.916672
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(24, 8)
+texture_normal = SubResource("AtlasTexture_8erm5")
+texture_pressed = SubResource("AtlasTexture_f1ek2")
+texture_hover = SubResource("AtlasTexture_tx1dd")
+script = SubResource("GDScript_x3wgy")
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="PlayerInput/Gameover/Control/Died/TextureButton"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.485, 0.485)
+pivot_offset = Vector2(24.054977, 7.903778)
+text = "REDO"
+label_settings = SubResource("LabelSettings_8erm5")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+path_desired_distance = 1.5
+simplify_path = true
+avoidance_enabled = true
+height = 2.0
+neighbor_distance = 3.0
+keep_y_velocity = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_v0iea")
+debug_color = Color(0, 0.6, 0.69803923, 1)
+
+[node name="Barbarian" parent="." instance=ExtResource("1_v0iea")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="CameraPivot" type="Node3D" parent="." node_paths=PackedStringArray("player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+top_level = true
+script = ExtResource("3_6t5aa")
+player = NodePath("..")
+
+[node name="PlayerCamera" type="Camera3D" parent="CameraPivot"]
+transform = Transform3D(1, 0, 0, 0, 0.7313537, 0.6819984, 0, -0.6819984, 0.7313537, 0, 8, 8)
+current = true
+
+[node name="Center" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.8896546, -0.23108387)
+light_volumetric_fog_energy = 0.2
+light_size = 1.0
+light_specular = 0.0
+shadow_enabled = true
+omni_range = 100.0
+omni_attenuation = 2.0
+
+[node name="Area3D" type="Area3D" parent="." groups=["combat", "player"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15095639, 0)
+collision_layer = 2
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0219727, 0)
+shape = SubResource("CapsuleShape3D_x3wgy")
+debug_color = Color(0.6055135, 0.36591247, 1, 0.41960785)
+
+[node name="Ray" type="RayCast3D" parent="."]
+
+[node name="Tick" type="Timer" parent="."]
+wait_time = 0.25
+autostart = true
+
+[connection signal="pressed" from="PlayerInput/Gameover/Control/Died/TextureButton" to="PlayerInput/Gameover/Control/Died/TextureButton" method="_on_pressed"]
+[connection signal="velocity_computed" from="NavigationAgent3D" to="." method="_on_navigation_agent_3d_velocity_computed"]
+[connection signal="timeout" from="Tick" to="." method="_on_tick_timeout"]

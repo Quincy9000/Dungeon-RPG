@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://de7to3nn0m6nr"]
+
+[ext_resource type="ArrayMesh" uid="uid://b2jp3cgmth32u" path="res://Models/Dungeon/Meshes/dungeon_wall_half_endcap.res" id="1_d70af"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sqej2"]
+size = Vector3(2, 4, 1)
+
+[node name="endcap" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2, 0, 0)
+mesh = ExtResource("1_d70af")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 2, 0)
+shape = SubResource("BoxShape3D_sqej2")
